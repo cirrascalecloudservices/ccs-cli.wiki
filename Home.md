@@ -56,7 +56,7 @@ sample transcript:
 
 ## ccs compute
 
-query compute resources
+query active compute resources
 
 sample transcript:
 
@@ -68,14 +68,14 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
-## ccs compute reserved
+## ccs compute staged
 
-query **reserved** compute resources
+query staged compute resources
 
 sample transcript:
 
 <pre>
-$ ccs compute reserved
+$ ccs compute staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
@@ -130,7 +130,7 @@ $ ccs compute
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
 
-$ ccs compute reserved
+$ ccs compute staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
