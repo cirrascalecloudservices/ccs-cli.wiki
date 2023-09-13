@@ -86,10 +86,10 @@ $ ccs compute staged
 
 Launch a reserved/on-demand compute resource. Billing is started.
 
-1. type: the compute resource type requested, e.g., a5000x8
-1. image: the os image to install on the compute resource e.g., ubuntu/focal
-1. user_data: base64-encoded
-1. tenant_data: base64-encoded
+1. type [required] the compute resource type requested, e.g., a5000x8
+1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
+1. user_data [optional] base64-encoded
+1. tenant_data [optional] base64-encoded
 
 sample transcript:
 
