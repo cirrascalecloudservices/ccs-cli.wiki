@@ -56,7 +56,7 @@ sample transcript:
 
 ## ccs compute
 
-query active compute resources
+Query active compute resources. Active resources are billed.
 
 sample transcript:
 
@@ -70,7 +70,7 @@ $ ccs compute
 
 ## ccs compute staged
 
-query staged compute resources
+Query staged compute resources. Staged resources are NOT billed.
 
 sample transcript:
 
@@ -84,7 +84,7 @@ $ ccs compute staged
 
 ## ccs compute launch
 
-Launch a reserved/on-demand compute resource. Billing is started.
+Launch a staged compute resource. The compute resources becomes active. Active resources are billed.
 
 1. type [required] the compute resource type requested, e.g., a5000x8
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
@@ -118,7 +118,7 @@ $ ccs compute staged
 
 ## ccs compute terminate
 
-Terminate reserved/on-demand compute resources. Billing is stopped.
+Terminate active compute resources. Billing is stopped.
 
 sample transcript:
 
