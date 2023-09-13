@@ -91,4 +91,10 @@ $ ccs compute
  name                  site   primary_ip         billing             tenant_data 
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
+
+$ ccs compute reserved
+==========================================================
+ name     site   primary_ip         tenant_data  billing 
+==========================================================
+ GPUC3D4               san01  123.45.67.90/24    reserved
 </pre>
