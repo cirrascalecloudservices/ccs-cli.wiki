@@ -2,8 +2,6 @@ Welcome to the ccs-cli wiki!
 
 ccs-cli is the Cirrascale command line interface.
 
-# Terms
-
 1. dedicated - Cirrascale compute resources on a long-term contract (months, years)
 1. reserved - Cirrascale compute resources on a short-term contract (days, weeks)
 1. on-demand - Cirrascale compute resources that can be launched no contract
