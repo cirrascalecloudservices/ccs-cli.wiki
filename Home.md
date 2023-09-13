@@ -4,7 +4,7 @@ ccs-cli is the Cirrascale command line interface.
 
 1. dedicated - Cirrascale compute resources on a long-term contract (months, years)
 1. reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is started when launched and stopped when terminated
-1. on-demand - Cirrascale compute resources that can be launched no contract.. billing is started when launched and stopped when terminated
+1. on-demand - Cirrascale compute resources on no contract.. billing is started when launched and stopped when terminated
 
 
 # Install
