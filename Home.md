@@ -41,9 +41,9 @@ query reserved compute resources
 <pre>
 $ ccs compute reserved
 ==========================================================
- name                  site   primary_ip         billing 
+ name     site   primary_ip         tenant_data  billing 
 ==========================================================
- GPUC3D4               san01  123.45.67.90/24    reserved
+ GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
 
 ## ccs compute launch
@@ -94,7 +94,7 @@ $ ccs compute
 
 $ ccs compute reserved
 ==========================================================
- name                  site   primary_ip         billing 
+ name     site   primary_ip         tenant_data  billing 
 ==========================================================
- GPUC3D4               san01  123.45.67.90/24    reserved
+ GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
