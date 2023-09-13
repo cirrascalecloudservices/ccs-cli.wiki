@@ -8,6 +8,18 @@ Welcome to the ccs-cli wiki!
 
 aka whoami
 
+example:
+
+<pre>
+% ccs self
+</pre>
+
+<pre>
+{
+ "name":"acme-corp"
+}
+</pre>
+
 ## ccs compute
 
 query compute resources
