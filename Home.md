@@ -1,6 +1,6 @@
 Welcome to the ccs-cli wiki!
 
-"ccs-cli" is the Cirrascale command line interface.
+"ccs-cli" is the Cirrascale command line interface. Cirrascale tenants can use ccs-cli to view/manage their compute resources.
 
 1. dedicated - Cirrascale compute resources on a long-term contract (months, years)
 1. reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is started when launched and stopped when terminated
