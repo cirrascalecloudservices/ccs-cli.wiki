@@ -135,3 +135,5 @@ $ ccs compute reserved
 ==========================================================
  GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
+
+Note- terminated bare metal compute can take several minutes before becoming available for launch again
