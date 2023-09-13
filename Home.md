@@ -55,6 +55,19 @@ $ ccs compute launch type=a5000x8 image=ubuntu/focal
 
 terminate a reserved/on-demand compute resource
 
+<pre>
+$ ccs compute terminate name=gpuc3d4
+[
+  {
+    "name": "GPUC3D4",
+    "site": "san01",
+    "primary_ip": "123.45.67.90/24",
+    "tenant_data": "",
+    "billing": "reserved"
+  }
+]
+</pre>
+
 ## ccs compute reserved
 
 query reserved compute resources
