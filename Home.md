@@ -45,13 +45,10 @@ and then add CCS_KEY using "advanced system settings" -> "environment variables"
 
 aka whoami
 
-example:
+sample transcript:
 
 <pre>
 % ccs self
-</pre>
-
-<pre>
 {
  "name":"acme-corp"
 }
@@ -61,7 +58,7 @@ example:
 
 query compute resources
 
-example:
+sample transcript:
 
 <pre>
 $ ccs compute
@@ -75,6 +72,8 @@ $ ccs compute
 
 query reserved compute resources
 
+sample transcript:
+
 <pre>
 $ ccs compute reserved
 ==========================================================
@@ -87,7 +86,7 @@ $ ccs compute reserved
 
 launch a reserved/on-demand compute resource
 
-example:
+sample transcript:
 
 <pre>
 $ ccs compute launch type=a5000x8 image=ubuntu/focal
@@ -110,6 +109,8 @@ $ ccs compute
 ## ccs compute terminate
 
 terminate reserved/on-demand compute resources
+
+sample transcript:
 
 <pre>
 $ ccs compute terminate name=gpuc3d4
