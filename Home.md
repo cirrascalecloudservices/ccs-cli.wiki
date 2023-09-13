@@ -53,7 +53,7 @@ $ ccs compute launch type=a5000x8 image=ubuntu/focal
 
 ## ccs compute terminate
 
-terminate a reserved/on-demand compute resource
+terminate reserved/on-demand compute resources
 
 <pre>
 $ ccs compute terminate name=gpuc3d4
