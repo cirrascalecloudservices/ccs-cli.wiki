@@ -34,6 +34,18 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
+## ccs compute reserved
+
+query reserved compute resources
+
+<pre>
+$ ccs compute reserved
+==========================================================
+ name     site   primary_ip         tenant_data  billing 
+==========================================================
+ GPUC3D4               san01  123.45.67.90/24    reserved
+</pre>
+
 ## ccs compute launch
 
 launch a reserved/on-demand compute resource
@@ -80,7 +92,3 @@ $ ccs compute
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
-
-## ccs compute reserved
-
-query reserved compute resources
