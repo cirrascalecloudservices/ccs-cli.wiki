@@ -44,7 +44,7 @@ and then add CCS_KEY using "advanced system settings" -> "environment variables"
 
 ## ccs self
 
-aka whoami
+Aka whoami, can serve as a test to verify ccs-cli api key is correct.
 
 sample transcript:
 
