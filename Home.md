@@ -73,6 +73,12 @@ $ ccs compute terminate name=gpuc3d4
     "billing": "reserved"
   }
 ]
+
+$ ccs compute
+==================================================================================
+ name                  site   primary_ip         billing             tenant_data 
+==================================================================================
+ GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
 ## ccs compute reserved
