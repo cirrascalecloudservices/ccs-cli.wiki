@@ -1,6 +1,6 @@
 Welcome to the ccs-cli wiki!
 
-ccs-cli is the Cirrascale command line interface
+ccs-cli is the Cirrascale command line interface.
 
 # Terms
 
