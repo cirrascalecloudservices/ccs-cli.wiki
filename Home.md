@@ -104,6 +104,11 @@ $ ccs compute
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
  GPUC3D4               san01  123.45.67.90/24    reserved
+
+$ ccs compute staged
+==========================================================
+ name     site   primary_ip         tenant_data  billing 
+==========================================================
 </pre>
 
 ## ccs compute terminate
@@ -138,3 +143,5 @@ $ ccs compute staged
 </pre>
 
 Note- terminated bare metal compute can take several minutes before becoming available for launch again
+
+## ccs compute power-cycle
