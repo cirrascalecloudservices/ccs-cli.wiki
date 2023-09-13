@@ -6,7 +6,11 @@ Welcome to the ccs-cli wiki!
 
 ## ccs self
 
+aka whoami
+
 ## ccs compute
+
+query compute resources
 
 ## ccs compute launch
 
@@ -18,4 +22,4 @@ terminate a reserved/on-demand compute resource
 
 ## ccs compute reserved
 
-query reserved compute
+query reserved compute resources
