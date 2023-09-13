@@ -38,6 +38,19 @@ $ ccs compute
 
 launch a reserved/on-demand compute resource
 
+example:
+
+<pre>
+$ ccs compute launch type=a5000x8 image=ubuntu/focal
+{
+  "name": "GPUC3D4",
+  "site": "san01",
+  "primary_ip": "123.45.67.90/24",
+  "tenant_data": "",
+  "billing": "reserved"
+}
+</pre>
+
 ## ccs compute terminate
 
 terminate a reserved/on-demand compute resource
