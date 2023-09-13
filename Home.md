@@ -6,7 +6,6 @@ Welcome to the ccs-cli wiki!
 1. reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is started when launched and stopped when terminated
 1. on-demand - Cirrascale compute resources on no contract.. billing is started when launched and stopped when terminated
 
-
 # Install
 
 ## Mac
@@ -71,7 +70,7 @@ $ ccs compute
 
 ## ccs compute reserved
 
-query reserved compute resources
+query **reserved** compute resources
 
 sample transcript:
 
