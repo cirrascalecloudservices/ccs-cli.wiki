@@ -24,6 +24,16 @@ example:
 
 query compute resources
 
+example:
+
+<pre>
+$ ccs compute
+==================================================================================
+ name                  site   primary_ip         billing             tenant_data 
+==================================================================================
+ GPUA1B2               san01  123.45.67.89/24    dedicated
+</pre>
+
 ## ccs compute launch
 
 launch a reserved/on-demand compute resource
