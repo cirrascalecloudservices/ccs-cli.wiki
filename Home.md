@@ -41,7 +41,7 @@ Dedicated compute resource lifecycle:
   graph TD;
       active;
 ```
-Dedicated compute resources are always active and are always billed.
+Dedicated compute resources are always active. Active compute resources are billed compute resources.
 
 On-demand compute resource lifecycle:
 ```mermaid
@@ -49,7 +49,7 @@ On-demand compute resource lifecycle:
       staged-- launch -->active;
       active-- terminate -->staged;
 ```
-Active on-demand compute resources are billed. Staged on-demand compute resources are NOT billed.
+Active compute resources are billed. Staged compute resources are NOT billed.
 
 1. dedicated - Cirrascale compute resources on a long-term contract (months, years).. billing is as agreed upon in contract
 1. reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is as agreed upon in contract.. billing is NOT tied to launch/terminate
