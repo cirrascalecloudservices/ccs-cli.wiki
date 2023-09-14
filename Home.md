@@ -86,14 +86,14 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
-## ccs compute staged
+## ccs compute reserved
 
-Query staged on-demand compute resources. Staged on-demand compute resources are available for launch. Staged on-demand compute resources are NOT billed.
+Query reserved on-demand compute resources. Reserved on-demand compute resources are available for launch. Reserved on-demand compute resources are NOT billed.
 
 sample transcript:
 
 <pre>
-$ ccs compute staged
+$ ccs compute reserved
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
@@ -128,7 +128,7 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
  GPUC3D4               san01  123.45.67.90/24    on-demand
 
-$ ccs compute staged
+$ ccs compute reserved
 
 $
 </pre>
@@ -157,7 +157,7 @@ $ ccs compute
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
 
-$ ccs compute staged
+$ ccs compute reserved
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
