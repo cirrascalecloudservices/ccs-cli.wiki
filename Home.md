@@ -4,7 +4,7 @@ Welcome to the ccs-cli wiki!
 
 # Terms
 
-1. dedicated - Cirrascale compute resources on contract
+1. dedicated - Cirrascale compute resources on contract.. billing is tied to contract
 2. <strike>reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is as agreed upon in contract.. billing is NOT tied to launch/terminate</strike>
 3. on-demand - Cirrascale compute resources on NO contract.. billing is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
 
