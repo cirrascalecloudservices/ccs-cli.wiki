@@ -129,9 +129,8 @@ $ ccs compute
  GPUC3D4               san01  123.45.67.90/24    on-demand
 
 $ ccs compute staged
-==========================================================
- name     site   primary_ip         tenant_data  billing 
-==========================================================
+
+$
 </pre>
 
 ## ccs compute terminate
