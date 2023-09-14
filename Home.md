@@ -36,20 +36,6 @@ pip install git+https://github.com/cirrascalecloudservices/ccs-cli --force-reins
 and then add CCS_KEY using "advanced system settings" -> "environment variables"
 
 # Usage
-Dedicated compute resource lifecycle:
-```mermaid
-  graph TD;
-      active;
-```
-Dedicated compute resources are always active. Active compute resources are billed compute resources.
-
-On-demand compute resource lifecycle:
-```mermaid
-  graph TD;
-      staged-- launch -->active;
-      active-- terminate -->staged;
-```
-Active compute resources are billed. Staged compute resources are NOT billed.
 
 1. dedicated - Cirrascale compute resources on a long-term contract (months, years).. billing is as agreed upon in contract
 1. reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is as agreed upon in contract.. billing is NOT tied to launch/terminate
@@ -70,7 +56,21 @@ sample transcript:
 
 ## ccs compute
 
-Query active compute resources. Active resources are billed.
+Query active compute resources. Active compute resources are billed compute resources.
+
+Dedicated compute resources are always active:
+```mermaid
+  graph TD;
+      active;
+```
+
+On-demand compute resources can be active or staged:
+```mermaid
+  graph TD;
+      staged-- launch -->active;
+      active-- terminate -->staged;
+```
+Active compute resources are billed. Staged compute resources are NOT billed.
 
 sample transcript:
 
