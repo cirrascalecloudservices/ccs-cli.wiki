@@ -58,13 +58,13 @@ $ ccs self
 
 Query active compute resources.
 
-"Dedicated" compute resources are always active and are always billed:
+"Dedicated" compute resources are always active and are always billed.. dedicated compute resource lifecycle:
 ```mermaid
   graph TD;
       active;
 ```
 
-"On-demand" compute resources can be active or staged:
+"On-demand" compute resources can be active or staged.. on-demand compute resource lifecycle:
 ```mermaid
   graph TD;
       staged-- "launch()" -->active;
