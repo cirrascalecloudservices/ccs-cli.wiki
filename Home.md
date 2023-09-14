@@ -69,8 +69,8 @@ Dedicated compute resources are always active:
 On-demand compute resources can be active or staged:
 ```mermaid
   graph TD;
-      staged-- launch() -->active;
-      active-- terminate() -->staged;
+      staged-- "launch()" -->active;
+      active-- "terminate()" -->staged;
 ```
 Active compute resources are billed. Staged compute resources are NOT billed.
 
