@@ -95,7 +95,7 @@ $ ccs compute staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
- GPUC3D4  san01  123.45.67.90/24                 reserved 
+ GPUC3D4  san01  123.45.67.90/24                 on-demand 
 </pre>
 
 ## ccs compute launch
