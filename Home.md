@@ -58,9 +58,7 @@ $ ccs self
 
 Query active compute resources.
 
-> Active compute resources are billed compute resources.
-
-Dedicated compute resources are always active:
+Dedicated compute resources are always active and are always billed:
 ```mermaid
   graph TD;
       active;
