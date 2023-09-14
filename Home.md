@@ -2,7 +2,7 @@ Welcome to the ccs-cli wiki!
 
 "ccs-cli" is the Cirrascale command line interface. Cirrascale cloud tenants can use it to view/manage their compute resources.
 
-# Terms
+Terms..
 
 1. dedicated - Cirrascale compute resources on contract.. billing is tied to contract
 2. <strike>reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is as agreed upon in contract.. billing is NOT tied to launch/terminate</strike>
