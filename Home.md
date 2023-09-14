@@ -1,6 +1,6 @@
 Welcome to the ccs-cli wiki!
 
-"ccs-cli" is the Cirrascale command line interface. Cirrascale cloud tenants can use it to view/manage their compute resources.
+"ccs-cli" is the Cirrascale command line interface. Cirrascale cloud tenants can use it to view/manage their compute resources. To use the ccs-cli, Cirrascale cloud tenants need a Cirrascale api key.
 
 Terms..
 
