@@ -48,9 +48,9 @@ Aka whoami, can serve as a test to verify ccs-cli api key is correct.
 sample transcript:
 
 <pre>
-% ccs self
+$ ccs self
 {
- "name":"acme-corp"
+ "name": "acme-corp"
 }
 </pre>
 
@@ -86,7 +86,7 @@ $ ccs compute
 
 ## ccs compute staged
 
-Query staged compute resources. Staged compute resources are available for launch. Staged compute resources are NOT billed.
+Query staged on-demand compute resources. Staged on-demand compute resources are available for launch. Staged on-demand compute resources are NOT billed.
 
 sample transcript:
 
