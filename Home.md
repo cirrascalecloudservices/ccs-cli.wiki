@@ -70,7 +70,7 @@ Query active compute resources.
 
 "On-demand" compute resources can be active or staged:
 ```mermaid
-  graph TD;
+  graph BT;
       staged-- "launch()" -->active;
       active-- "terminate()" -->staged;
 ```
