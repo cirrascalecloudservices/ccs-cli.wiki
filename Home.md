@@ -70,7 +70,7 @@ $ ccs compute
 
 ## ccs compute staged
 
-Query staged compute resources. Staged resources are NOT billed.
+Query staged compute resources. Staged compute resources are available for launch. Staged compute resources are NOT billed.
 
 sample transcript:
 
