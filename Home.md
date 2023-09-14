@@ -2,6 +2,12 @@ Welcome to the ccs-cli wiki!
 
 "ccs-cli" is the Cirrascale command line interface. Cirrascale cloud tenants can use it to view/manage their compute resources.
 
+# Terms
+
+1. dedicated - Cirrascale compute resources on contract
+2. <strike>reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is as agreed upon in contract.. billing is NOT tied to launch/terminate</strike>
+3. on-demand - Cirrascale compute resources on NO contract.. billing is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
+
 # Install
 
 ## Mac
@@ -36,10 +42,6 @@ pip install git+https://github.com/cirrascalecloudservices/ccs-cli --force-reins
 and then add CCS_KEY using "advanced system settings" -> "environment variables"
 
 # Usage
-
-1. dedicated - Cirrascale compute resources on contract
-2. <strike>reserved - Cirrascale compute resources on a short-term contract (days, weeks).. billing is as agreed upon in contract.. billing is NOT tied to launch/terminate</strike>
-3. on-demand - Cirrascale compute resources on NO contract.. billing is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
 
 ## ccs self
 
