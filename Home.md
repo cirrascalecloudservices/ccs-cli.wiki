@@ -77,7 +77,7 @@ Query active compute resources.
       staged-- "launch()" -->active;
       active-- "terminate()" -->staged;
 ```
-Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (metered?).
+Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (NOT metered?).
 
 sample transcript:
 
