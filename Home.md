@@ -4,14 +4,16 @@ Welcome to the ccs-cli wiki!
 
 Terms..
 
-1. 'dedicated' - Cirrascale STATIC compute resources on contract
-1. 'reserved' - Cirrascale ELASTIC compute resources on contract (launch/terminate)
-1. 'on-demand' - Cirrascale ELASTIC compute resources on NO contract (launch/terminate)
-   1. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
+1. 'dedicated' - Cirrascale static compute resources on contract
+1. 'reserved' - Cirrascale ELASTIC compute resources on contract (use launch/terminate)
+1. 'on-demand' - Cirrascale ELASTIC compute resources on NO contract (use launch/terminate).. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
 1. 'active' and 'staged'
-   1. launched implies active
-   1. terminated implies staged
+   1. dedicated compute is always active
+   1. launched compute is active
+   1. terminated compute is staged
 1. 'elastic' compute resources - compute resources that are acquired/released via launch()/terminate() api
+1. a 'launched' compute resource is active
+1. a 'terminated' compute resource is staged
 
 # 1 Install
 
