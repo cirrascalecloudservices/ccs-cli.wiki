@@ -11,7 +11,7 @@ Terms..
    1. dedicated compute is always active
    1. launched compute is active
    1. terminated compute is staged
-1. 'elastic' compute resources - compute resources that are acquired/released via launch()/terminate() api
+1. 'elastic' compute resources - compute resources that use launch/terminate api
 1. a 'launched' compute resource is active
 1. a 'terminated' compute resource is staged
 
