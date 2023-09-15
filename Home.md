@@ -73,7 +73,7 @@ Query active compute resources.
 
 "Elastic" compute resources use launch/terminate and can be active or staged:
 ```mermaid
-  graph BT;
+  graph TD;
       staged-- "launch()" -->active;
       active-- "terminate()" -->staged;
 ```
