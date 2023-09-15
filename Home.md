@@ -102,12 +102,12 @@ $ ccs compute reserved
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
- GPUC3D4  san01  123.45.67.90/24                 on-demand 
+ GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
 
 ## ccs compute launch
 
-Launch a staged on-demand compute resource. Billing is started.
+Launch a staged elastic compute resource.
 
 1. type [required] the compute resource type requested, e.g., a5000x8
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
@@ -123,7 +123,7 @@ $ ccs compute launch type=a5000x8 image=ubuntu/focal
   "site": "san01",
   "primary_ip": "123.45.67.90/24",
   "tenant_data": "",
-  "billing": "on-demand"
+  "billing": "reserved"
 }
 
 $ ccs compute
@@ -131,7 +131,7 @@ $ ccs compute
  name                  site   primary_ip         billing             tenant_data 
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
- GPUC3D4               san01  123.45.67.90/24    on-demand
+ GPUC3D4               san01  123.45.67.90/24    reserved
 
 $ ccs compute reserved
 
@@ -140,7 +140,7 @@ $
 
 ## ccs compute terminate
 
-Terminate active on-demand compute resources. Billing is stopped.
+Terminate active elastic compute resources.
 
 sample transcript:
 
@@ -152,7 +152,7 @@ $ ccs compute terminate name=gpuc3d4
     "site": "san01",
     "primary_ip": "123.45.67.90/24",
     "tenant_data": "",
-    "billing": "on-demand"
+    "billing": "reserved"
   }
 ]
 
@@ -166,10 +166,10 @@ $ ccs compute reserved
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
- GPUC3D4  san01  123.45.67.90/24                 on-demand 
+ GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
 
-Note- terminated bare metal compute can take several minutes before becoming available for launch again
+Note- terminated bare metal elastic compute can take several minutes before becoming available for launch again
 
 ## ccs compute power-cycle
 
