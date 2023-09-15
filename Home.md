@@ -9,7 +9,7 @@ Terms..
 1. 'on-demand' - Cirrascale ELASTIC compute resources on NO contract (launch/terminate)
    1. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
 1. 'active' and 'staged'
-1. 'elastic' compute resource - a compute resource that is acquired/released via launch()/terminate() api
+1. 'elastic' compute resources - compute resources that are acquired/released via launch()/terminate() api
 
 # 1 Install
 
