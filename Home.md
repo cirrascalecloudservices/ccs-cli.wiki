@@ -71,13 +71,13 @@ Query active compute resources.
       active;
 ```
 
-"On-demand" compute resources can be active or staged:
+"Elastic" compute resources use launch/terminate and can be active or staged:
 ```mermaid
   graph BT;
       staged-- "launch()" -->active;
       active-- "terminate()" -->staged;
 ```
-Active compute resources are billed. Staged compute resources are NOT billed.
+Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (metered?).
 
 sample transcript:
 
