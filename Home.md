@@ -98,7 +98,7 @@ $ ccs compute
 
 ## ccs compute reserved
 
-Query reserved on-demand compute resources. Reserved on-demand compute resources are available for launch. Reserved on-demand compute resources are NOT billed.
+Query reserved elastic compute resources. Reserved elastic compute resources are available for launch. Reserved elastic compute resources are NOT billed.
 
 sample transcript:
 
