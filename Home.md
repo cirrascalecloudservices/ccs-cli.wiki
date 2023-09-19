@@ -76,7 +76,7 @@ Query active compute resources.
   graph TD;
       staged+uninstalled-- "launch()" -->active+installed;
 
-      staged+uninstalled-- "terminate()" -->staged+uninstalled;
+      active+installed-- "terminate()" -->staged+uninstalled;
 ```
 Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (NOT metered?).
 
