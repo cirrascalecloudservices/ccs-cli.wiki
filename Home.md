@@ -74,8 +74,9 @@ Query active compute resources.
 "Elastic" compute resources use launch/terminate and can be active or staged:
 ```mermaid
   graph TD;
-      staged-- "launch()" -->active;
-      active-- "terminate()" -->staged;
+      staged+uninstalled-- "launch()" -->active+installed;
+
+      staged+uninstalled-- "terminate()" -->staged+uninstalled;
 ```
 Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (NOT metered?).
 
