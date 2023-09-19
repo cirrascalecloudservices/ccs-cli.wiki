@@ -67,16 +67,22 @@ Query active compute resources.
 
 "Dedicated" compute resources are always active and are always billed:
 ```mermaid
-  graph TD;
-      active;
+stateDiagram
+state active {
+uninstalled --> installed : install()
+installed --> uninstalled : uninstall()
+}
 ```
 
 "Elastic" compute resources use launch/terminate and can be active or staged:
 ```mermaid
-  graph TD;
-      staged-- "launch()" -->active;
-
-      active-- "terminate()" -->staged;
+stateDiagram
+staged --> installed : launch()
+state active {
+uninstalled --> installed : install()
+installed --> uninstalled : uninstall()
+}
+active --> staged : terminate()
 ```
 Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (NOT metered?).
 
