@@ -98,7 +98,7 @@ $ ccs compute
 
 ## ccs compute reserved
 
-Query reserved elastic compute resources. Reserved elastic compute resources are available for launch. Reserved elastic compute resources are NOT billed.
+Query staged reserved elastic compute resources. Staged reserved elastic compute resources are available for launch. Staged reserved elastic compute resources are NOT billed.
 
 sample transcript:
 
