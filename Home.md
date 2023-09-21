@@ -63,14 +63,14 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
-## ccs compute reserved
+## ccs compute staged
 
 Query staged elastic compute resources. Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
 
 sample transcript:
 
 <pre>
-$ ccs compute reserved
+$ ccs compute staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
@@ -105,7 +105,7 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
  GPUC3D4               san01  123.45.67.90/24    reserved
 
-$ ccs compute reserved
+$ ccs compute staged
 
 $
 </pre>
@@ -134,7 +134,7 @@ $ ccs compute
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
 
-$ ccs compute reserved
+$ ccs compute staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
