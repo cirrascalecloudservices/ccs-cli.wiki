@@ -84,7 +84,7 @@ installed --> uninstalled : uninstall()
 }
 active --> staged : terminate()
 ```
-Active elastic compute resources are billed (metered?). Staged elastic compute resources are NOT billed (NOT metered?).
+Active elastic compute resources are billed/metered. Staged elastic compute resources are NOT billed/metered.
 
 sample transcript:
 
@@ -98,7 +98,7 @@ $ ccs compute
 
 ## ccs compute reserved
 
-Query staged reserved elastic compute resources. Staged reserved elastic compute resources are available for launch. Staged reserved elastic compute resources are NOT billed.
+Query staged elastic compute resources. Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
 
 sample transcript:
 
