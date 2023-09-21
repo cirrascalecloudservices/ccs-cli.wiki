@@ -13,25 +13,6 @@ Terms..
    1. 'launched' compute resources are active
    1. 'terminated' compute resources are staged
 
-# Usage
-
-## ccs self
-
-Aka whoami, can serve as a test to verify ccs-cli api key is correct.
-
-sample transcript:
-
-<pre>
-$ ccs self
-{
- "name": "acme-corp"
-}
-</pre>
-
-## ccs compute
-
-Query active compute resources.
-
 "Dedicated" compute resources are always active and are always billed:
 ```mermaid
 stateDiagram
@@ -52,6 +33,25 @@ installed --> uninstalled : uninstall()
 active --> staged : terminate()
 ```
 Active elastic compute resources are billed/metered. Staged elastic compute resources are NOT billed/metered.
+
+# Usage
+
+## ccs self
+
+Aka whoami, can serve as a test to verify ccs-cli api key is correct.
+
+sample transcript:
+
+<pre>
+$ ccs self
+{
+ "name": "acme-corp"
+}
+</pre>
+
+## ccs compute
+
+Query active compute resources.
 
 sample transcript:
 
