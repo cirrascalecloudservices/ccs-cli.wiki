@@ -32,7 +32,7 @@ installed --> uninstalled : uninstall()
 }
 active --> staged : terminate()
 ```
-Active elastic compute resources are billed/metered. Staged elastic compute resources are NOT billed/metered.
+Active elastic compute resources are billed/metered (on-demand rate or reserved rate). Staged elastic compute resources are NOT billed/metered.
 
 # Usage
 
