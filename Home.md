@@ -79,6 +79,14 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
+## ccs compute install
+
+tbd
+
+## ccs compute uninstall
+
+tbd
+
 ## ccs compute staged
 
 Query staged elastic compute resources. Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
