@@ -1,6 +1,22 @@
 Welcome to the ccs-cli wiki!
 
-"ccs-cli" is the Cirrascale command line interface. Cirrascale cloud tenants can use ccs-cli to view/manage their Cirrascale cloud compute resources. A Cirrascale cloud api key is need to use the ccs-cli. Contact Cirrascale support for your api key.
+Download: https://github.com/cirrascalecloudservices/ccs-cli
+
+"ccs-cli" is the Cirrascale command line interface. Cirrascale cloud tenants can use ccs-cli to view/manage their Cirrascale cloud compute resources. ccs-cli uses ccs-api on the backend. A Cirrascale cloud api key is need to use the ccs-cli. Contact Cirrascale support for your api key.
+
+```mermaid
+graph LR
+
+subgraph e.g., user's macbook
+ccs-cli
+end
+
+subgraph Cirrascale Cloud
+ccs-api-->compute-->network-->storage
+end
+
+ccs-cli-- https --> ccs-api
+```
 
 Terms..
 
