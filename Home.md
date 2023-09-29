@@ -28,6 +28,7 @@ Terms..
    1. 'dedicated' compute resources are always active
    1. 'launched' compute resources are active
    1. 'terminated' compute resources are staged
+1. 'installed' and 'uninstalled': operational states
 
 "Dedicated" compute resources are always active and are always billed/metered:
 ```mermaid
