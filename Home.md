@@ -81,9 +81,17 @@ $ ccs compute
 
 ## ccs compute install
 
+Power-on compute resource(s) and install os image.
+
+The compute resource(s) must be in the 'uninstalled' state to install.
+
 tbd
 
 ## ccs compute uninstall
+
+Uninstall/erase and power-off compute resource(s).
+
+The compute resource(s) must be in the 'installed' state to uninstall.
 
 tbd
 
