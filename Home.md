@@ -89,7 +89,7 @@ tbd
 
 ## ccs compute staged
 
-Query staged elastic compute resources. Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
+Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
 
 sample transcript:
 
