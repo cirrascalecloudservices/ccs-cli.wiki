@@ -87,15 +87,23 @@ Power-on compute resource(s) and install os image.
 
 The compute resource(s) must be in the 'uninstalled' state to install.
 
-tbd
+sample transcript:
+
+<pre>
+$ ccs compute install name=gpuab12 image=ubuntu/focal
+</pre>
 
 ## ccs compute uninstall
 
-Uninstall/erase and power-off compute resource(s).
+Uninstall/disk-erase and power-off compute resource(s).
 
 The compute resource(s) must be in the 'installed' state to uninstall.
 
-tbd
+sample transcript:
+
+<pre>
+$ ccs compute uninstall name=gpuab12
+</pre>
 
 ## ccs compute staged
 
