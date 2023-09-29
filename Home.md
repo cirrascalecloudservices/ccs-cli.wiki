@@ -29,7 +29,7 @@ Terms..
    1. 'launched' compute resources are active
    1. 'terminated' compute resources are staged
 
-"Dedicated" compute resources are always active and are always billed:
+"Dedicated" compute resources are always active and are always billed/metered:
 ```mermaid
 stateDiagram
 state active {
