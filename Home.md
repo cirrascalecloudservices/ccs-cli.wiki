@@ -86,9 +86,15 @@ $ ccs compute
 
 Query active compute resources status.
 
-1. "+installed" steady state.. machine is powered on and os image installed
-1. "+uninstalled" steady state.. machine is powered off and disks erased
-1. "+working" transient state
+1. state
+   1. "+installed" steady state.. machine is powered on and os image installed
+   1. "+uninstalled" steady state.. machine is powered off and disks erased
+   1. "+working" transient state
+1. image e.g, ubuntu/focal
+1. power.. on or off (or error)
+1. cpu
+1. memory
+1. storage
 
 ## ccs compute install
 
