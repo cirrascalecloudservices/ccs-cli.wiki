@@ -122,11 +122,11 @@ $ ccs compute staged
 
 ## ccs compute launch
 
-Launch a staged elastic compute resource.
+Acquire compute resource(s), power-on and install os image and tenant ssh keys.
 
-1. type [required] the compute resource type requested, e.g., a5000x8
+1. type [required] the compute resource type to acquire, e.g., a5000x8
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
-1. user_data [optional] base64-encoded
+1. user_data [optional] base64-encoded, e.g., cloud-init script
 1. tenant_data [optional] base64-encoded
 
 sample transcript:
