@@ -98,6 +98,10 @@ sample transcript:
 $ ccs compute install name=gpuab12 image=ubuntu/focal
 </pre>
 
+<pre>
+$ ccs compute install name=gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
+</pre>
+
 ## ccs compute uninstall
 
 Uninstall/disk-erase and power-off compute resource(s).
