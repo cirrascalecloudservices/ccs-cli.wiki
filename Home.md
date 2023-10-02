@@ -84,7 +84,7 @@ $ ccs compute
 
 ## ccs compute install
 
-Power-on compute resource(s) and install os image.
+Power-on compute resource(s) and install os image and tenant ssh keys.
 
 The compute resource(s) must be in the 'uninstalled' state to install.
 
