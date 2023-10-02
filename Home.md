@@ -82,6 +82,14 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
+## ccs compute
+
+Query active compute resources status.
+
+1. "+installed" steady state.. machine is powered on and os image installed
+1. "+uninstalled" steady state.. machine is powered off and disks erased
+1. "+working" transient state
+
 ## ccs compute install
 
 Power-on compute resource(s) and install os image and tenant ssh keys.
