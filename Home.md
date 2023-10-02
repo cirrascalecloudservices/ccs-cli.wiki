@@ -82,7 +82,7 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
-## ccs compute
+## ccs compute status
 
 Query active compute resources status.
 
