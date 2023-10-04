@@ -218,6 +218,8 @@ $ ccs compute staged
 
 Note- terminated bare metal elastic compute can take several minutes before becoming available for launch again
 
+## ccs compute power-on
+## ccs compute power-off
 ## ccs compute power-cycle
 
 TODO
