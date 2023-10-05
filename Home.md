@@ -12,7 +12,7 @@ ccs-cli[ccs-cli, e.g.,\n% ccs compute]
 end
 
 subgraph Cirrascale Cloud
-ccs-api-->ccs-ctl-plane-->compute+network+storage
+ccs-api-->ccs-ctlplane-->compute+network+storage
 end
 
 ccs-cli--https-->ccs-api
