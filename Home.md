@@ -130,14 +130,6 @@ sample transcript:
 $ ccs compute/uninstall gpuab12
 </pre>
 
-## ccs compute/user-data
-
-Query default compute resource user-data
-
-<pre>
-$ ccs compute/user-data gpuab12
-</pre>
-
 ## ccs compute/staged
 
 Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
@@ -217,6 +209,14 @@ $ ccs compute/staged
 </pre>
 
 Note- terminated bare metal elastic compute can take several minutes before becoming available for launch again
+
+## ccs compute/user-data
+
+Query default compute resource user-data
+
+<pre>
+$ ccs compute/user-data gpuab12
+</pre>
 
 ## ccs compute/power-on
 ## ccs compute/power-off
