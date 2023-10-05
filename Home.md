@@ -106,6 +106,14 @@ Query active compute resources status.
 1. memory
 1. storage
 
+<pre>
+$ ccs compute/status gpuab12
+=====================================================================================================================================================================
+ name     site   type             status            primary_ip         tenant_data  billing    image         power  cpu                              memory   storage 
+=====================================================================================================================================================================
+ GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
+</pre>
+
 ## ccs compute/install
 
 Power-on compute resource(s) and install os image and tenant ssh keys.
