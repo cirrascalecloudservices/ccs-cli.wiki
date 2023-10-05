@@ -122,8 +122,7 @@ The compute resource(s) must be in the 'uninstalled' state to install.
 
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
 1. user_data [optional] base64-encoded, e.g., cloud-init script
-1. tenant_data [optional] data to be associated with this elastic compute resource..
-   1. e.g., tenant can use this data to correlate this elastic compute resource back to tenant's system of record
+1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
 
 sample transcript:
 
@@ -170,7 +169,7 @@ Acquire compute resource(s), power-on and install os image and tenant ssh keys.
 1. type [required] the compute resource type to acquire, e.g., a5000x8
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
 1. user_data [optional] base64-encoded, e.g., cloud-init script
-1. tenant_data [optional] base64-encoded
+1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
 
 sample transcript:
 
@@ -248,3 +247,5 @@ TODO
 1. "image" valid values
    1. "ubuntu/focal" ubuntu 20.04
    1. "ubuntu/jammy" ubuntu 22.04
+1. "tenant_data" [optional] tenant-supplied data
+   1. e.g., tenant can use this data to correlate this elastic compute resource back to tenant's system of record
