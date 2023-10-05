@@ -241,3 +241,9 @@ $ ccs compute/user-data gpuab12
 ## ccs compute/power-cycle
 
 TODO
+
+# Appendix
+
+1. "image" valid values
+   1. "ubuntu/focal" ubuntu 20.04
+   1. "ubuntu/jammy" ubuntu 22.04
