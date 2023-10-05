@@ -122,7 +122,8 @@ The compute resource(s) must be in the 'uninstalled' state to install.
 
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
 1. user_data [optional] base64-encoded, e.g., cloud-init script
-1. tenant_data [optional] base64-encoded
+1. tenant_data [optional] data to be associated with this elastic compute resource..
+   1. e.g., tenant can use this data to correlate this elastic compute resource back to tenant's system of record
 
 sample transcript:
 
