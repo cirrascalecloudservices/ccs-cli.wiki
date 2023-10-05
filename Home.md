@@ -82,7 +82,7 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
 </pre>
 
-## ccs compute status
+## ccs compute/status
 
 Query active compute resources status.
 
@@ -96,7 +96,7 @@ Query active compute resources status.
 1. memory
 1. storage
 
-## ccs compute install
+## ccs compute/install
 
 Power-on compute resource(s) and install os image and tenant ssh keys.
 
@@ -109,16 +109,16 @@ The compute resource(s) must be in the 'uninstalled' state to install.
 sample transcript:
 
 <pre>
-$ ccs compute install name=gpuab12 image=ubuntu/focal
+$ ccs compute/install gpuab12 image=ubuntu/focal
 </pre>
 
 <pre>
-$ ccs compute install name=gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
+$ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
 </pre>
 
 Note- Both static/dedicated and dynamic/elastic compute resources can be installed and uninstalled.
 
-## ccs compute uninstall
+## ccs compute/uninstall
 
 Uninstall/disk-erase and power-off compute resource(s).
 
@@ -127,32 +127,32 @@ The compute resource(s) must be in the 'installed' state to uninstall.
 sample transcript:
 
 <pre>
-$ ccs compute uninstall name=gpuab12
+$ ccs compute/uninstall gpuab12
 </pre>
 
-## ccs compute user-data
+## ccs compute/user-data
 
 Query default compute resource user-data
 
 <pre>
-$ ccs compute user-data name=gpuab12
+$ ccs compute/user-data gpuab12
 </pre>
 
-## ccs compute staged
+## ccs compute/staged
 
 Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
 
 sample transcript:
 
 <pre>
-$ ccs compute staged
+$ ccs compute/staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
  GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
 
-## ccs compute launch
+## ccs compute/launch
 
 Acquire compute resource(s), power-on and install os image and tenant ssh keys.
 
@@ -164,7 +164,7 @@ Acquire compute resource(s), power-on and install os image and tenant ssh keys.
 sample transcript:
 
 <pre>
-$ ccs compute launch type=a5000x8 image=ubuntu/focal
+$ ccs compute/launch type=a5000x8 image=ubuntu/focal
 {
   "name": "GPUC3D4",
   "site": "san01",
@@ -180,19 +180,19 @@ $ ccs compute
  GPUA1B2               san01  123.45.67.89/24    dedicated
  GPUC3D4               san01  123.45.67.90/24    reserved
 
-$ ccs compute staged
+$ ccs compute/staged
 
 $
 </pre>
 
-## ccs compute terminate
+## ccs compute/terminate
 
 Terminate active elastic compute resources.
 
 sample transcript:
 
 <pre>
-$ ccs compute terminate name=gpuc3d4
+$ ccs compute/terminate gpuc3d4
 [
   {
     "name": "GPUC3D4",
@@ -209,7 +209,7 @@ $ ccs compute
 ==================================================================================
  GPUA1B2               san01  123.45.67.89/24    dedicated
 
-$ ccs compute staged
+$ ccs compute/staged
 ==========================================================
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
@@ -218,8 +218,8 @@ $ ccs compute staged
 
 Note- terminated bare metal elastic compute can take several minutes before becoming available for launch again
 
-## ccs compute power-on
-## ccs compute power-off
-## ccs compute power-cycle
+## ccs compute/power-on
+## ccs compute/power-off
+## ccs compute/power-cycle
 
 TODO
