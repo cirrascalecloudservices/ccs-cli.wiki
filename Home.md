@@ -65,6 +65,16 @@ Active compute resources can be self-serve installed (power-on, os image) and/or
 
 # Usage
 
+General synopsis:
+<pre>
+$ ccs noun[/verb] [args...] [name=value...]
+</pre>
+
+1. noun e.g., compute
+1. verb e.g., install
+1. args unnamed args, e.g., gpuab12
+1. name=value named args, i.e., name/value pairs, e.g., image=ubuntu/focal
+
 ## ccs self
 
 Aka whoami, can serve as a test to verify ccs-cli api key is correct.
