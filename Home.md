@@ -20,6 +20,17 @@ ccs-cli--https-->ccs-api
 
 Terms..
 
+```mermaid
+graph
+compute-->dedicated
+compute-->elastic
+elastic-->ondemand
+elastic-->reserved
+compute["compute\n(install/uninstall)"]
+dedicated["dedicated\n(static)"]
+elastic["elastic\n(dynamic via launch/terminate)"]
+```
+
 1. 'dedicated' - Cirrascale static compute resources on contract
 1. 'elastic' - Cirrascale dynamic compute resources using launch/terminate api
    1. 'reserved' - Cirrascale ELASTIC compute resources on contract (use launch/terminate)
@@ -29,6 +40,8 @@ Terms..
    1. 'launched' compute resources are active
    1. 'terminated' compute resources are staged
 1. 'installed' and 'uninstalled': operational states
+
+Any compute resource can be installed and/or uninstalled. Installed means powering on and installing OS image. Uninstalled means disk-erasing and powering off.
 
 "Dedicated" compute resources are always active and are always billed/metered:
 ```mermaid
