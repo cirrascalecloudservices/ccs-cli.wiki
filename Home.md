@@ -20,7 +20,7 @@ ccs-cli--https-->ccs-api
 
 Terms..
 
-Cirrascale cloud compute resources come in two flavors: dedicated and elastic. Furthermore, elastic compute resources come in two sub-flavors: ondemand and reserved. All compute resource flavors can be installed and/or uninstalled. Installed means powering on and installing OS image. Uninstalled means disk-erasing and powering off.
+Cirrascale cloud compute resources come in two flavors: dedicated (static) and elastic (dynamic). Furthermore, elastic compute resources come in two sub-flavors: ondemand and reserved. All compute resource flavors can be installed and/or uninstalled. Installed means powering on and installing OS image. Uninstalled means disk-erasing and powering off.
 
 ```mermaid
 graph
@@ -28,9 +28,6 @@ compute-->dedicated
 compute-->elastic
 elastic-->ondemand
 elastic-->reserved
-compute["compute\n(install/uninstall)"]
-dedicated["dedicated\n(static)"]
-elastic["elastic\n(dynamic via launch/terminate)"]
 ```
 
 1. 'dedicated' - Cirrascale static compute resources on contract
