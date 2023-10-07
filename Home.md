@@ -75,6 +75,8 @@ $ ccs noun[/verb] [args...] [name=value...]
 1. args unnamed args, e.g., gpuab12
 1. name=value named args, i.e., name/value pairs, e.g., image=ubuntu/focal
 
+TODO queries vs mutations
+
 ## ccs self
 
 Aka whoami, can serve as a test to verify ccs-cli api key is correct.
