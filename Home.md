@@ -144,7 +144,7 @@ Power-on compute resource(s) and install os image and tenant ssh keys.
 
 The compute resource(s) must be in the 'uninstalled' state to install.
 
-1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
+1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs images" to get a list of available os images)
 1. user_data [optional] base64-encoded, e.g., cloud-init script
 1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
 
