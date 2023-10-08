@@ -140,7 +140,7 @@ $ ccs compute/status gpuab12
 
 ## ccs compute/install
 
-Power-on compute resource(s) and install os image and tenant ssh keys.
+Power-on compute resource(s) and install os image and ssh authorized key.
 
 The compute resource(s) must be in the 'uninstalled' state to install.
 
@@ -172,6 +172,8 @@ sample transcript:
 $ ccs compute/uninstall gpuab12
 </pre>
 
+Note- uninstalling compute resources can take a few minutes before becoming available for install again
+
 ## ccs compute/staged
 
 Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
@@ -188,7 +190,7 @@ $ ccs compute/staged
 
 ## ccs compute/launch
 
-Acquire compute resource(s), power-on and install os image and tenant ssh keys.
+Acquire compute resource, power-on and install os image and tenant ssh keys.
 
 1. type [required] the compute resource type to acquire, e.g., a5000x8
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
@@ -221,7 +223,7 @@ $
 
 ## ccs compute/terminate
 
-Terminate active elastic compute resources.
+Release active elastic compute resources.
 
 sample transcript:
 
