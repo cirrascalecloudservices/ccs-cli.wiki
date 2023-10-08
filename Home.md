@@ -225,6 +225,8 @@ $
 
 Release active elastic compute resources.
 
+The compute resource(s) can be in the 'installed' state or the 'uninstalled' state to release/terminate. If the compute resource(s) is in the 'installed' state then 'uninstall' is invoked first (see compute/uninstall).
+
 sample transcript:
 
 <pre>
@@ -251,8 +253,6 @@ $ ccs compute/staged
 ==========================================================
  GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
-
-Note- terminated bare metal elastic compute can take several minutes before becoming available for launch again
 
 ## ccs compute/user-data
 
