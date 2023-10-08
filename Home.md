@@ -223,9 +223,7 @@ $
 
 ## ccs compute/terminate
 
-Release active elastic compute resources.
-
-The compute resource(s) can be in the 'installed' state or the 'uninstalled' state to release/terminate. If the compute resource(s) is in the 'installed' state then 'uninstall' is invoked first (see compute/uninstall).
+Release active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (installed, uninstalled, working) to terminate.
 
 sample transcript:
 
