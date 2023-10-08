@@ -267,6 +267,19 @@ $ ccs compute/user-data gpuab12
 
 TODO
 
+## ccs images
+
+Get valid os images.
+
+<pre>
+% ccs images
+GET https://api.cirrascale.net/images
+[
+  "ubuntu/focal",
+  "ubuntu/jammy"
+]
+</pre>
+
 # Appendix
 
 1. "image" valid values
