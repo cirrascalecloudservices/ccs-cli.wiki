@@ -64,7 +64,7 @@ active --> staged : terminate()
 ```
 Active elastic compute resources are billed/metered (on-demand rate or reserved rate). Staged elastic compute resources are NOT billed/metered.
 
-Active compute resources can be self-serve installed (power-on, os image) and/or uninstalled (disk erase, power-off).
+Active compute resources can be self-serve installed (power-on, install os image) and/or uninstalled (disk erase, power-off).
 
 # Usage
 
