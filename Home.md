@@ -55,10 +55,10 @@ installed --> uninstalled : uninstall()
 ```mermaid
 stateDiagram
 staged: staged[+uninstalled]
-staged --> installed : launch()
+staged --> uninstalled : launch()
 state active {
-uninstalled --> installed : install()
 installed --> uninstalled : uninstall()
+uninstalled --> installed : install()
 }
 active --> staged : terminate()
 ```
