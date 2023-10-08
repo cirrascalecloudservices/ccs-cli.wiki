@@ -149,7 +149,7 @@ The compute resource(s) must be in the 'uninstalled' state to install.
 1. user_data [optional] base64-encoded, e.g., cloud-init script
 1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
 
-sample transcript:
+sample transcripts:
 
 <pre>
 $ ccs compute/install gpuab12 image=ubuntu/focal
