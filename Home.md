@@ -191,35 +191,24 @@ $ ccs compute/staged
 
 ## ccs compute/launch
 
-Acquire compute resource, power-on and install os image and tenant ssh keys.
+Acquire compute resource.
 
 1. type [required] the compute resource type to acquire, e.g., a5000x8
-1. image [required] the os image to install on the compute resource e.g., ubuntu/focal
-1. user_data [optional] base64-encoded, e.g., cloud-init script
 1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
 
 sample transcript:
 
 <pre>
-$ ccs compute/launch type=a5000x8 image=ubuntu/focal
+$ ccs compute/launch type=a5000x8
 {
   "name": "GPUC3D4",
   "site": "san01",
+  "type": "4u-8xgpu-4028gr",
+  "status": "active",
   "primary_ip": "123.45.67.90/24",
   "tenant_data": "",
   "billing": "reserved"
 }
-
-$ ccs compute
-==================================================================================
- name                  site   primary_ip         billing             tenant_data 
-==================================================================================
- GPUA1B2               san01  123.45.67.89/24    dedicated
- GPUC3D4               san01  123.45.67.90/24    reserved
-
-$ ccs compute/staged
-
-$
 </pre>
 
 ## ccs compute/terminate
@@ -239,18 +228,6 @@ $ ccs compute/terminate gpuc3d4
     "billing": "reserved"
   }
 ]
-
-$ ccs compute
-==================================================================================
- name                  site   primary_ip         billing             tenant_data 
-==================================================================================
- GPUA1B2               san01  123.45.67.89/24    dedicated
-
-$ ccs compute/staged
-==========================================================
- name     site   primary_ip         tenant_data  billing 
-==========================================================
- GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
 
 ## ccs compute/user-data
