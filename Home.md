@@ -173,7 +173,7 @@ sample transcript:
 $ ccs compute/uninstall gpuab12
 </pre>
 
-Note- uninstalling compute resources can take a few minutes before becoming available for install again
+> Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
 
 ## ccs compute/staged
 
@@ -191,7 +191,7 @@ $ ccs compute/staged
 
 ## ccs compute/launch
 
-Administrative acquire staged compute resources. The compute resources state transition to active+uninstalled.
+Administrative acquire currently staged compute resources. The compute resources state transition to active+uninstalled.
 
 1. type [required] the compute resource type to acquire, e.g., a5000x8
 1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
@@ -213,7 +213,7 @@ $ ccs compute/launch type=a5000x8
 
 ## ccs compute/terminate
 
-Administrative release active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (installed, uninstalled, working) to terminate.
+Administrative release currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (installed, uninstalled, working) to terminate.
 
 sample transcript:
 
