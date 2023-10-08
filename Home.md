@@ -141,7 +141,7 @@ $ ccs compute/status gpuab12
 
 ## ccs compute/install
 
-Power-on compute resource(s) and install os image and ssh authorized key.
+Operational power-on compute resource(s) and install os image and ssh authorized key.
 
 The compute resource(s) must be in the 'uninstalled' state to install.
 
@@ -163,9 +163,9 @@ Note- Both static/dedicated and dynamic/elastic compute resources can be install
 
 ## ccs compute/uninstall
 
-Uninstall/disk-erase and power-off compute resource(s).
+Operational uninstall/secure-disk-erase and power-off compute resource(s).
 
-The compute resource(s) must be in the 'installed' state to uninstall.
+The compute resource(s) must be in the '+installed' state to uninstall.
 
 sample transcript:
 
@@ -213,7 +213,7 @@ $ ccs compute/launch type=a5000x8
 
 ## ccs compute/terminate
 
-Administrative release currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (installed, uninstalled, working) to terminate.
+Administrative release currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (+installed, +uninstalled, +working) to terminate.
 
 sample transcript:
 
