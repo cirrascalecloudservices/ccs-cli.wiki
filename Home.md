@@ -240,9 +240,9 @@ Query default compute resource user-data
 $ ccs compute/user-data gpuab12
 </pre>
 
-## ccs compute/power-on
-## ccs compute/power-off
-## ccs compute/power-cycle
+## compute/power-on
+## compute/power-off
+## compute/power-cycle
 
 TODO
 
