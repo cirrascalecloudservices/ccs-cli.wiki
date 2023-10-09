@@ -54,12 +54,12 @@ installed --> uninstalled : uninstall()
 "Elastic" compute resources use launch/terminate and can be active or staged:
 ```mermaid
 stateDiagram
-staged: staged
-staged --> uninstalled : launch()
+state staged { +uninstalled }
 state active {
 installed --> uninstalled : uninstall()
 uninstalled --> installed : install()
 }
+staged --> uninstalled : launch()
 active --> staged : terminate()
 ```
 Active elastic compute resources are billed/metered (on-demand rate or reserved rate). Staged elastic compute resources are NOT billed/metered.
