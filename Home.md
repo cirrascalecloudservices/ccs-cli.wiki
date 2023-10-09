@@ -196,7 +196,7 @@ $ ccs compute/terminate gpuc3d4
 ]
 </pre>
 
-## compute/install q=... image= [user_data=]
+## compute/install
 
 Operational power-on compute resource(s) and install os image and ssh authorized key.
 
@@ -217,7 +217,7 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | 
 
 Note- Both static/dedicated and dynamic/elastic compute resources can be installed and uninstalled.
 
-## compute/uninstall q=...
+## compute/uninstall
 
 Operational uninstall/secure-disk-erase and power-off compute resource(s).
 
