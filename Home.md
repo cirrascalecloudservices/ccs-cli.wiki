@@ -139,6 +139,49 @@ $ ccs compute/status gpuab12
  GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
 </pre>
 
+## ccs compute/launch
+
+Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
+
+1. type [required] the compute resource type to acquire, e.g., a5000x8
+1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
+
+sample transcript:
+
+<pre>
+$ ccs compute/launch type=a5000x8
+{
+  "name": "GPUC3D4",
+  "site": "san01",
+  "type": "4u-8xgpu-4028gr",
+  "status": "active",
+  "primary_ip": "123.45.67.90/24",
+  "tenant_data": "",
+  "billing": "reserved"
+}
+</pre>
+
+## ccs compute/terminate
+
+Deactivate currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (+installed, +uninstalled, +working) to terminate.
+
+sample transcript:
+
+<pre>
+$ ccs compute/terminate gpuc3d4
+[
+  {
+    "name": "GPUC3D4",
+    "site": "san01",
+    "type": "4u-8xgpu-4028gr",
+    "status": "staged",
+    "primary_ip": "123.45.67.90/24",
+    "tenant_data": "",
+    "billing": "reserved"
+  }
+]
+</pre>
+
 ## ccs compute/install
 
 Operational power-on compute resource(s) and install os image and ssh authorized key.
@@ -187,49 +230,6 @@ $ ccs compute/staged
  name     site   primary_ip         tenant_data  billing 
 ==========================================================
  GPUC3D4  san01  123.45.67.90/24                 reserved 
-</pre>
-
-## ccs compute/launch
-
-Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
-
-1. type [required] the compute resource type to acquire, e.g., a5000x8
-1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
-
-sample transcript:
-
-<pre>
-$ ccs compute/launch type=a5000x8
-{
-  "name": "GPUC3D4",
-  "site": "san01",
-  "type": "4u-8xgpu-4028gr",
-  "status": "active",
-  "primary_ip": "123.45.67.90/24",
-  "tenant_data": "",
-  "billing": "reserved"
-}
-</pre>
-
-## ccs compute/terminate
-
-Deactivate currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (+installed, +uninstalled, +working) to terminate.
-
-sample transcript:
-
-<pre>
-$ ccs compute/terminate gpuc3d4
-[
-  {
-    "name": "GPUC3D4",
-    "site": "san01",
-    "type": "4u-8xgpu-4028gr",
-    "status": "staged",
-    "primary_ip": "123.45.67.90/24",
-    "tenant_data": "",
-    "billing": "reserved"
-  }
-]
 </pre>
 
 ## ccs compute/user-data
