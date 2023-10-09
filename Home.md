@@ -54,7 +54,7 @@ installed --> uninstalled : uninstall()
 "Elastic" compute resources use launch/terminate and can be active or staged:
 ```mermaid
 stateDiagram
-staged: staged[+uninstalled]
+staged: staged
 staged --> uninstalled : launch()
 state active {
 installed --> uninstalled : uninstall()
