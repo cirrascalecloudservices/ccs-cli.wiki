@@ -80,7 +80,7 @@ $ ccs noun[/verb] [args...] [name=value...]
 
 TODO queries vs mutations
 
-## ccs self
+## self
 
 Aka whoami, can serve as a test to verify ccs-cli api key is correct.
 
@@ -93,7 +93,7 @@ $ ccs self
 }
 </pre>
 
-## ccs compute
+## compute
 
 Query active compute resources administrative status.
 
@@ -117,7 +117,7 @@ $ ccs compute gpuab12
  GPUAB12  san01  active  123.45.67.89/24  dedicated
 </pre>
 
-## ccs compute/status
+## compute/status
 
 Query active compute resources deeper operational status.
 
@@ -139,7 +139,7 @@ $ ccs compute/status gpuab12
  GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
 </pre>
 
-## ccs compute/staged
+## compute/staged
 
 Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
 
@@ -153,7 +153,7 @@ $ ccs compute/staged
  GPUC3D4  san01  123.45.67.90/24                 reserved 
 </pre>
 
-## ccs compute/launch
+## compute/launch
 
 Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
 
@@ -175,7 +175,7 @@ $ ccs compute/launch type=a5000x8
 }
 </pre>
 
-## ccs compute/terminate
+## compute/terminate
 
 Deactivate currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (+installed, +uninstalled, +working) to terminate.
 
@@ -196,7 +196,7 @@ $ ccs compute/terminate gpuc3d4
 ]
 </pre>
 
-## ccs compute/install
+## compute/install
 
 Operational power-on compute resource(s) and install os image and ssh authorized key.
 
@@ -218,7 +218,7 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | 
 
 Note- Both static/dedicated and dynamic/elastic compute resources can be installed and uninstalled.
 
-## ccs compute/uninstall
+## compute/uninstall
 
 Operational uninstall/secure-disk-erase and power-off compute resource(s).
 
@@ -232,7 +232,7 @@ $ ccs compute/uninstall gpuab12
 
 > Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
 
-## ccs compute/user-data
+## compute/user-data
 
 Query default compute resource user-data
 
@@ -246,7 +246,7 @@ $ ccs compute/user-data gpuab12
 
 TODO
 
-## ccs images
+## images
 
 Get valid os images.
 
