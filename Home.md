@@ -191,7 +191,7 @@ $ ccs compute/staged
 
 ## ccs compute/launch
 
-Administrative acquire currently staged compute resources. The compute resources state transition to active+uninstalled.
+Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
 
 1. type [required] the compute resource type to acquire, e.g., a5000x8
 1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
@@ -213,7 +213,7 @@ $ ccs compute/launch type=a5000x8
 
 ## ccs compute/terminate
 
-Administrative release currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (+installed, +uninstalled, +working) to terminate.
+Deactivate currently active compute resources. The compute resources state transition to staged+uninstalled. The compute resource(s) can be in any operational state (+installed, +uninstalled, +working) to terminate.
 
 sample transcript:
 
