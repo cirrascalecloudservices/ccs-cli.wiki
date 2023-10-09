@@ -196,7 +196,7 @@ $ ccs compute/terminate gpuc3d4
 ]
 </pre>
 
-## compute/install
+## compute/install q=... image= [user_data=]
 
 Operational power-on compute resource(s) and install os image and ssh authorized key.
 
@@ -204,7 +204,6 @@ The compute resource(s) must be in the 'uninstalled' state to install.
 
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs images" to get a list of available os images)
 1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
-1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
 
 sample transcripts:
 
@@ -218,7 +217,7 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | 
 
 Note- Both static/dedicated and dynamic/elastic compute resources can be installed and uninstalled.
 
-## compute/uninstall
+## compute/uninstall q=...
 
 Operational uninstall/secure-disk-erase and power-off compute resource(s).
 
