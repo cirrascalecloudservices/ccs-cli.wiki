@@ -70,13 +70,12 @@ Active compute resources can be self-serve installed (power-on, install os image
 
 General synopsis:
 <pre>
-$ ccs noun[/verb] [args...] [name=value...]
+$ ccs path [args...] [name=value...]
 </pre>
 
-1. noun e.g., compute
-1. verb e.g., install
-1. args unnamed args, e.g., gpuab12
-1. name=value named args, i.e., name/value pairs, e.g., image=ubuntu/focal
+1. path: action, e.g., compute/install
+1. args: unnamed args, e.g., gpuab12
+1. name=value: named args, i.e., name/value pairs, e.g., image=ubuntu/focal
 
 TODO queries vs mutations
 
