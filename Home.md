@@ -139,6 +139,20 @@ $ ccs compute/status gpuab12
  GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
 </pre>
 
+## ccs compute/staged
+
+Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
+
+sample transcript:
+
+<pre>
+$ ccs compute/staged
+==========================================================
+ name     site   primary_ip         tenant_data  billing 
+==========================================================
+ GPUC3D4  san01  123.45.67.90/24                 reserved 
+</pre>
+
 ## ccs compute/launch
 
 Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
@@ -217,20 +231,6 @@ $ ccs compute/uninstall gpuab12
 </pre>
 
 > Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
-
-## ccs compute/staged
-
-Query staged elastic compute resources (on-demand or reserved). Staged elastic compute resources are available for launch. Staged elastic compute resources are NOT billed/metered.
-
-sample transcript:
-
-<pre>
-$ ccs compute/staged
-==========================================================
- name     site   primary_ip         tenant_data  billing 
-==========================================================
- GPUC3D4  san01  123.45.67.90/24                 reserved 
-</pre>
 
 ## ccs compute/user-data
 
