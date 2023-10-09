@@ -261,9 +261,6 @@ GET https://api.cirrascale.net/compute/images
 
 # Appendix
 
-1. "image" valid values
-   1. "ubuntu/focal" ubuntu 20.04
-   1. "ubuntu/jammy" ubuntu 22.04
 1. "tenant_data" [optional] tenant-supplied data
    1. e.g., tenant can use this data to correlate this elastic compute resource back to tenant's system of record
    1. cirrascale ccs api does NOT interpret the contents of tenant_data in any way whatsoever
