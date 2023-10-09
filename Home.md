@@ -235,6 +235,8 @@ $ ccs compute/uninstall gpuab12
 
 Query default compute resource user-data
 
+TODO further explain
+
 <pre>
 $ ccs compute/user-data gpuab12
 </pre>
