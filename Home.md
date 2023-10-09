@@ -201,7 +201,7 @@ Operational power-on compute resource(s) and install os image and ssh authorized
 
 The compute resource(s) must be in the 'uninstalled' state to install.
 
-1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs images" to get a list of available os images)
+1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
 1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
 
 sample transcripts:
