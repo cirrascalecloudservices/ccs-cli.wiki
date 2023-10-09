@@ -34,8 +34,9 @@ reserved-->elastic
 
 1. 'dedicated' - Cirrascale static compute resources on contract
 1. 'elastic' - Cirrascale dynamic compute resources using launch/terminate api
-   1. 'reserved' - Cirrascale ELASTIC compute resources on contract (use launch/terminate)
+   1. <strike>'spot' tbd</strike>
    1. <strike>'on-demand' - Cirrascale ELASTIC compute resources on NO contract (use launch/terminate).. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated [tbd]</strike>
+   1. 'reserved' - Cirrascale ELASTIC compute resources on contract (use launch/terminate)
 1. 'active' and 'staged': administrative states
    1. 'dedicated' compute resources are always active
    1. 'launched' compute resources are active
