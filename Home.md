@@ -56,7 +56,12 @@ uninstalled --> installed : install()
 staged --> uninstalled : launch()
 active --> staged : terminate()
 ```
-Active compute resources are billed/metered (reserved, on-demand or spot rate). Staged compute resources are NOT billed/metered. Active compute resources can be self-serve installed (power-on, install os image) and/or self-serve uninstalled (secure disk erase, power-off).
+Active compute resources are billed/metered (reserved, on-demand or spot rate). Staged compute resources are NOT billed/metered.
+
+Active compute resources can be:
+   1. self-serve installed (power-on, install os image)
+   1. self-serve uninstalled (secure disk erase, power-off).
+   1. self-serve power-reset
 
 # Usage
 
