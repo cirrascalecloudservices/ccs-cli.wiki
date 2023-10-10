@@ -24,14 +24,6 @@ Terms..
 
 Cirrascale cloud compute resources come in two flavors: dedicated (static) and elastic (dynamic). Furthermore, elastic compute resources come in two sub-flavors: ondemand and reserved. All compute resource flavors can be installed and/or uninstalled. Installed means powering on and installing OS image. Uninstalled means disk-erasing and powering off.
 
-```mermaid
-graph BT
-dedicated-->compute
-elastic-->compute
-ondemand-->elastic
-reserved-->elastic
-```
-
 usage states:
 1. <strike>'spot' - tbd</strike>
 1. 'on-demand' - Cirrascale compute resources on NO contract (use launch/terminate).. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
