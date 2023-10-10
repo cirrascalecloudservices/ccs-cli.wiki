@@ -39,16 +39,7 @@ admin states:
 operational states:
 1. '+installed', '+uninstalled', '+working': operational states
 
-"Dedicated" compute resources are always active and are always billed/metered:
-```mermaid
-stateDiagram
-state active {
-uninstalled --> installed : install()
-installed --> uninstalled : uninstall()
-}
-```
-
-"Elastic" compute resources use launch/terminate and can be active or staged:
+Compute resources use launch/terminate and can be active or staged:
 ```mermaid
 stateDiagram
 state staged { +uninstalled }
@@ -59,9 +50,9 @@ uninstalled --> installed : install()
 staged --> uninstalled : launch()
 active --> staged : terminate()
 ```
-Active elastic compute resources are billed/metered (on-demand rate or reserved rate). Staged elastic compute resources are NOT billed/metered.
+Active compute resources are billed/metered (on-demand rate or reserved rate). Staged compute resources are NOT billed/metered.
 
-Active compute resources can be self-serve installed (power-on, install os image) and/or uninstalled (disk erase, power-off).
+Active compute resources can be self-serve installed (power-on, install os image) and/or uninstalled (secure disk erase, power-off).
 
 # Usage
 
