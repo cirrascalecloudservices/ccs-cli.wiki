@@ -32,11 +32,11 @@ ondemand-->elastic
 reserved-->elastic
 ```
 
-administrative states:
+admin states:
 1. <strike>'spot' - tbd</strike>
 1. 'on-demand' - Cirrascale compute resources on NO contract (use launch/terminate).. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
 1. 'reserved' - Cirrascale compute resources on scheduled contract, e.g., MON-FRI 9a-5p (use launch/terminate)
-1. 'dedicated' - Cirrascale compute resources on non-scheduled contract (use launch/terminate)
+1. 'dedicated' - Cirrascale compute resources on non-scheduled contract
 
 operational states:
 1. 'active' and 'staged': administrative states
