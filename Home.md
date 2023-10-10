@@ -27,8 +27,8 @@ Compute resource usage:
    1. billing/metering lifecycle is NOT tied to launch/terminate
 1. 'reserved' - Cirrascale Cloud compute resources on short-term contract, e.g., MON-FRI 9a-5p
    1. billing/metering lifecycle is tied to launch/terminate
-   1. billing/metering is at the reserved rate in-schedule
-   1. billing/metering is at the on-demand rate outside-schedule
+   1. launched/active compute resources are billed/metered at the reserved rate in-schedule
+   1. launched/active compute resources are billed/metered at the on-demand rate outside-schedule
 1. 'on-demand' - Cirrascale Cloud compute resources on NO contract
    1. billing/metering lifecycle is tied to launch/terminate
 1. <strike>'spot' - [tbd]</strike>
