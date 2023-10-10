@@ -29,13 +29,14 @@ usage states:
 1. <strike>'spot' - [tbd]</strike>
 
 admin states:
-1. 'active' and 'staged': administrative states
-   1. 'dedicated' compute resources are always active
-   1. 'launched' compute resources are active
-   1. 'terminated' compute resources are staged
+1. 'active' and 'staged': admin states
+   1. 'launched' compute resources are active compute resources
+   1. 'terminated' compute resources are staged compute resources
+1. admin state changes affect billing/metering
 
 operational states:
 1. '+installed', '+uninstalled', '+working': operational states
+1. operational state changes DO NOT affect billing/metering
 
 Cirrascale cloud compute resources use launch/terminate and can be active or staged:
 ```mermaid
