@@ -25,7 +25,7 @@ Terms..
 Compute resource usage:
 1. 'dedicated' - Cirrascale Cloud compute resources on long-term contract
    1. billing/metering lifecycle is NOT tied to launch/terminate
-1. 'reserved' - Cirrascale Cloud compute resources on short-term scheduled contract, e.g., MON-FRI 9a-5p
+1. 'reserved' - Cirrascale Cloud compute resources on short-term/scheduled contract, e.g., MON-FRI 9a-5p
    1. billing/metering lifecycle is tied to launch/terminate
    1. launched/active compute resources are billed/metered at the reserved rate in-schedule
    1. launched/active compute resources are billed/metered at the on-demand rate outside-schedule
