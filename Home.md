@@ -31,6 +31,7 @@ Compute resource usage:
    1. launched/active compute resources are billed/metered at the on-demand rate outside-schedule
 1. 'on-demand' - Cirrascale Cloud compute resources on NO contract
    1. billing/metering lifecycle is tied to launch/terminate
+   1. launched/active compute resources are billed/metered at the on-demand rate
 1. <strike>'spot' - [tbd]</strike>
 
 Compute resource admin states:
