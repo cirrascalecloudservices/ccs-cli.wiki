@@ -22,7 +22,7 @@ ccs-cli--https-->ccs-api
 
 Terms..
 
-usage states:
+Compute resource usage types:
 1. 'dedicated' - Cirrascale Cloud compute resources on contract
    1. billing/metering lifecycle is NOT tied to launch/terminate
 1. 'reserved' - Cirrascale Cloud compute resources on SCHEDULED contract, e.g., MON-FRI 9a-5p
@@ -33,7 +33,7 @@ usage states:
    1. billing/metering lifecycle is tied to launch/terminate
 1. <strike>'spot' - [tbd]</strike>
 
-admin states:
+Compute resource admin states:
 1. 'active' and 'staged': admin states
    1. 'launched' compute resources are active compute resources
    1. billing/metering is started when compute resources are launched
@@ -41,7 +41,7 @@ admin states:
    1. billing/metering is stopped when compute resources are terminated
 1. admin state changes affect billing/metering
 
-operational states:
+Compute resource operational states:
 1. '+installed', '+uninstalled', '+working': operational states
 1. operational state changes DO NOT affect billing/metering
 
