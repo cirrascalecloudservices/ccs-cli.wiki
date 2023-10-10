@@ -22,8 +22,6 @@ ccs-cli--https-->ccs-api
 
 Terms..
 
-Cirrascale cloud compute resources come in two flavors: dedicated (static) and elastic (dynamic). Furthermore, elastic compute resources come in two sub-flavors: ondemand and reserved. All compute resource flavors can be installed and/or uninstalled. Installed means powering on and installing OS image. Uninstalled means disk-erasing and powering off.
-
 usage states:
 1. 'dedicated' - Cirrascale Cloud compute resources on contract
 1. 'reserved' - Cirrascale Cloud compute resources on scheduled contract, e.g., MON-FRI 9a-5p (use launch/terminate)
@@ -52,7 +50,7 @@ active --> staged : terminate()
 ```
 Active compute resources are billed/metered (on-demand rate or reserved rate). Staged compute resources are NOT billed/metered.
 
-Active compute resources can be self-serve installed (power-on, install os image) and/or uninstalled (secure disk erase, power-off).
+Active compute resources can be self-serve installed (power-on, install os image) and/or self-serve uninstalled (secure disk erase, power-off).
 
 # Usage
 
