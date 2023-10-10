@@ -26,9 +26,9 @@ Cirrascale cloud compute resources come in two flavors: dedicated (static) and e
 
 usage states:
 1. <strike>'spot' - tbd</strike>
-1. 'on-demand' - Cirrascale compute resources on NO contract (use launch/terminate).. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
-1. 'reserved' - Cirrascale compute resources on scheduled contract, e.g., MON-FRI 9a-5p (use launch/terminate)
-1. 'dedicated' - Cirrascale compute resources on non-scheduled contract
+1. 'dedicated' - Cirrascale Cloud compute resources on contract
+1. 'reserved' - Cirrascale Cloud compute resources on scheduled contract, e.g., MON-FRI 9a-5p (use launch/terminate)
+1. 'on-demand' - Cirrascale Cloud compute resources on NO contract (use launch/terminate).. billing lifecycle is tied to launch/terminate.. billing is started when compute resource is launched and billing is stopped when compute resource is terminated
 
 admin states:
 1. 'active' and 'staged': administrative states
@@ -39,7 +39,7 @@ admin states:
 operational states:
 1. '+installed', '+uninstalled', '+working': operational states
 
-Compute resources use launch/terminate and can be active or staged:
+Cirrascale cloud compute resources use launch/terminate and can be active or staged:
 ```mermaid
 stateDiagram
 state staged { +uninstalled }
