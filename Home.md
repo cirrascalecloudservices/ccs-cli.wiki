@@ -22,7 +22,7 @@ ccs-cli--https-->ccs-api
 
 Terms..
 
-Compute resource "usage":
+Compute resource "usage" types:
 1. 'dedicated' - Cirrascale cloud compute resources on long-term contract
    1. billing/metering lifecycle is NOT tied to launch/terminate
 1. 'reserved' - Cirrascale cloud compute resources on short-term/scheduled contract, e.g., MON-FRI 9am-5pm
