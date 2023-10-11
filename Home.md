@@ -96,27 +96,27 @@ Query compute resources.
 ccs compute [deviceNames...] [status=0]
 </pre>
 
-1. deviceNames: the compute resource names to query
+1. deviceNames: the compute resource names to query.. if no compute resource names are given then all compute resources are queried
 1. status: set non-zero for deeper status
 
 sample transcript:
 
 <pre>
 $ ccs compute
-====================================================
- name     site   status  primary_ip       billing 
-====================================================
- GPUAB12  san01  active  123.45.67.89/24  dedicated
- GPUCD34  san01  active  123.45.67.90/24  dedicated
- GPUEF56  san01  active  123.45.67.91/24  dedicated
+=======================================================================
+ name     site   type             status  billing    primary_ip 
+=======================================================================
+ GPUAB12  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.89/24 
+ GPUCD34  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.90/24 
+ GPUEF56  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.91/24 
 </pre>
 
 <pre>
 $ ccs compute gpuab12
-====================================================
- name     site   status  primary_ip       billing 
-====================================================
- GPUAB12  san01  active  123.45.67.89/24  dedicated
+=======================================================================
+ name     site   type             status  billing    primary_ip 
+=======================================================================
+ GPUAB12  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.89/24 
 </pre>
 
 ## compute/status
