@@ -55,7 +55,7 @@ uninstalled --> installed : install()
 staged --> uninstalled : launch()
 active --> staged : terminate()
 ```
-Active compute resources are billed/metered (reserved, on-demand or spot rate). Staged compute resources are NOT billed/metered.
+Active compute resources are billed/metered (reserved rate, on-demand rate or spot rate). Staged compute resources are NOT billed/metered.
 
 Active compute resources can be:
    1. self-serve installed (power-on, install os image)
