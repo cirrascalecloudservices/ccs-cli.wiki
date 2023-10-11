@@ -36,8 +36,8 @@ Compute resource "usage":
 
 Compute resource admin states:
 1. 'active' and 'staged': admin states
-   1. launching a compute resource transitions the compute resource state to 'active'.. billing/metering is started when compute resources are launched/active
-   1. terminating a compute resource transitions the compute resource state to 'staged'.. billing/metering is stopped when compute resources are terminated/staged
+   1. launching a compute resource transitions the compute resource state to 'active'.. billing/metering is started
+   1. terminating a compute resource transitions the compute resource state to 'staged'.. billing/metering is stopped
 1. admin state changes affect billing/metering
 
 Compute resource operational states:
