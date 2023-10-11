@@ -142,30 +142,6 @@ admin status (here 'active') is augmented w/operational status (here '+installed
 
 > Note- deep status is subject to throttle
 
-## compute/status
-
-<strike>
-Query active compute resources deeper operational status.
-
-1. state
-   1. "+installed" steady state.. machine is powered on and os image installed
-   1. "+uninstalled" steady state.. machine is powered off and disks erased
-   1. "+working" transient state
-1. image the installed os image, e.g, ubuntu/focal
-1. power.. on or off (or error)
-1. cpu
-1. memory
-1. storage
-
-<pre>
-$ ccs compute/status gpuab12
-=====================================================================================================================================================================
- name     site   type             status            primary_ip         tenant_data  billing    image         power  cpu                              memory   storage 
-=====================================================================================================================================================================
- GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
-</pre>
-</strike>
-
 ## compute/launch
 
 Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
