@@ -241,6 +241,16 @@ GET https://api.cirrascale.net/compute/images
 ]
 </pre>
 
+## billing
+
+Get current billing/usage report.
+
+<pre>
+$ ccs billing
+GET https://api.cirrascale.net/billing
+...
+</pre>
+
 # Appendix
 
 1. "tenant_data" [optional] tenant-supplied data
