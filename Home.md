@@ -128,6 +128,16 @@ $ ccs compute gpuab12 status=1
  GPUAB12  san01  4u-8xgpu-4028gr  active+installed  dedicated  123.45.67.89/24  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB
 </pre>
 
+1. operational state
+   1. "+installed" steady state.. machine is powered on and os image installed
+   1. "+uninstalled" steady state.. machine is powered off and disks erased
+   1. "+working" transient state
+1. image the installed os image, e.g, ubuntu/focal
+1. power.. on or off (or error)
+1. cpu
+1. memory
+1. storage
+
 admin status (here 'active') is augmented w/operational status (here '+installed')
 
 > Note- deep status is subject to throttle
