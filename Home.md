@@ -241,7 +241,7 @@ GET https://api.cirrascale.net/compute/images
 ]
 </pre>
 
-## billing
+## billing [BETA]
 
 Get current billing/usage report.
 
