@@ -246,7 +246,7 @@ $ ccs compute/user-data gpuab12
 
 ## compute/power-on
 ## compute/power-off
-## compute/power-cycle
+## compute/power-reset
 
 TODO
 
