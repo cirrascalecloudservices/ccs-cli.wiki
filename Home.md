@@ -253,6 +253,10 @@ GET https://api.cirrascale.net/billing
 
 # Appendix
 
+Notes:
 1. "tenant_data" [optional] tenant-supplied data
    1. e.g., tenant can use this data to correlate this elastic compute resource back to tenant's system of record
    1. cirrascale ccs api does NOT interpret the contents of tenant_data in any way whatsoever
+
+Known issues:
+1. need to use 'site', e.g., site=san01
