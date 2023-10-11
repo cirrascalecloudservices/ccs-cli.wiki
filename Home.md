@@ -90,7 +90,14 @@ $ ccs self
 
 ## compute
 
-Query active compute resources administrative status.
+Query compute resources.
+
+<pre>
+ccs compute [deviceNames...] [status=0]
+</pre>
+
+1. deviceNames: the compute resource names to query
+1. status: set non-zero for deeper status
 
 sample transcript:
 
