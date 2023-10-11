@@ -99,7 +99,7 @@ ccs compute [deviceNames...] [status=0]
 1. deviceNames: the compute resource names to query.. if no compute resource names are given then all compute resources are queried
 1. status: set non-zero for deep status
 
-sample transcript:
+examples:
 
 <pre>
 $ ccs compute
