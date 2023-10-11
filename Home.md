@@ -98,7 +98,7 @@ ccs compute [deviceNames...] [status=0]
 
 1. deviceNames: the compute resource names to query
    1. if no compute resource names are given then all compute resources are queried
-1. status: set non-zero for deep status
+1. status: set non-zero for deep operational status
 
 examples:
 
@@ -134,6 +134,7 @@ admin status (active) is augmented w/operational status (+installed)
 
 ## compute/status
 
+<strike>
 Query active compute resources deeper operational status.
 
 1. state
@@ -153,8 +154,7 @@ $ ccs compute/status gpuab12
 =====================================================================================================================================================================
  GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
 </pre>
-
-Note- deep status is subject to throttle
+</strike>
 
 ## compute/launch
 
