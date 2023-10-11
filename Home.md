@@ -97,7 +97,7 @@ ccs compute [deviceNames...] [status=0]
 </pre>
 
 1. deviceNames: the compute resource names to query.. if no compute resource names are given then all compute resources are queried
-1. status: set non-zero for deeper status
+1. status: set non-zero for deep status
 
 sample transcript:
 
@@ -118,6 +118,16 @@ $ ccs compute gpuab12
 =======================================================================
  GPUAB12  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.89/24 
 </pre>
+
+<pre>
+$ ccs compute gpuab12 status=1
+====================================================================================================================================================
+ name     site   type             status            billing    primary_ip       image  power  cpu                              memory   storage 
+====================================================================================================================================================
+ GPUAB12  san01  4u-8xgpu-4028gr  active+installed  dedicated  123.45.67.89/24  /      on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB
+</pre>
+
+Note- deep status is subject to throttle
 
 ## compute/status
 
@@ -140,6 +150,8 @@ $ ccs compute/status gpuab12
 =====================================================================================================================================================================
  GPUAB12  san01  4u-8xgpu-4028gr  active+installed  123.45.67.89/24                 dedicated  ubuntu/focal  on     Intel(R) Xeon(R) CPU E5-2630 v4  128 GiB  1.3 TB 
 </pre>
+
+Note- deep status is subject to throttle
 
 ## compute/launch
 
