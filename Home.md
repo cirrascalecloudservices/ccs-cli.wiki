@@ -187,24 +187,24 @@ $ ccs compute/terminate gpuc3d4
 
 ## compute/install
 
-Operational power-on compute resource(s) and install os image and ssh authorized key.
+Operational power-on compute resource(s) and install os image and ssh authorized key(s).
 
-The compute resource(s) must be in the 'uninstalled' state to install.
+The compute resource(s) must be in the '+uninstalled' state to install.
 
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
 1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
 
 sample transcripts:
 
+Install gpuab12 using default user-data:
 <pre>
 $ ccs compute/install gpuab12 image=ubuntu/focal
 </pre>
 
+Install gpuab12 using tenant-provided user-data:
 <pre>
 $ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
 </pre>
-
-Note- Both static/dedicated and dynamic/elastic compute resources can be installed and uninstalled.
 
 ## compute/uninstall
 
@@ -222,7 +222,11 @@ $ ccs compute/uninstall gpuab12
 
 ## compute/user-data
 
-Query default compute resource user-data
+<pre>
+% ccs compute/user-data [resourceNames...]
+</pre>
+
+Query default Cirrascale-managed compute resource user-data.
 
 TODO further explain
 
