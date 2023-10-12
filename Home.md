@@ -47,7 +47,7 @@ Compute resource operational states:
 Cirrascale cloud compute resources use launch/terminate and can be active or staged:
 ```mermaid
 stateDiagram
-state staged { +uninstalled }
+state staged { (uninstalled) }
 state active {
 installed --> uninstalled : uninstall()
 uninstalled --> installed : install()
