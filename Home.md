@@ -144,9 +144,9 @@ admin status (here 'active') is augmented w/operational status (here '+installed
 
 ## compute/install
 
-Operational power-on compute resource(s) and install os image and ssh authorized key(s).
+Power-on compute resource(s) and install os image and ssh authorized key(s). Does NOT affect billing/metering.
 
-The compute resource(s) must be in the '+uninstalled' state to install.
+The compute resource(s) must be in the '+uninstalled' operational state to install. Installing an already installed compute resource returns failure.
 
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
 1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
@@ -165,9 +165,9 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | 
 
 ## compute/uninstall
 
-Operational uninstall/secure-disk-erase and power-off compute resource(s).
+Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect billing/metering.
 
-The compute resource(s) must be in the '+installed' state to uninstall.
+The compute resource(s) must be in the '+installed' operational state to uninstall. Uninstalling an already uninstalled compute resource returns success.
 
 sample transcript:
 
