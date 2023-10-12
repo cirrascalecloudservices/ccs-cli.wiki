@@ -142,6 +142,41 @@ admin status (here 'active') is augmented w/operational status (here '+installed
 
 > Note- deep status is subject to throttle
 
+## compute/install
+
+Operational power-on compute resource(s) and install os image and ssh authorized key(s).
+
+The compute resource(s) must be in the '+uninstalled' state to install.
+
+1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
+1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
+
+sample transcripts:
+
+Install gpuab12 using default user-data:
+<pre>
+$ ccs compute/install gpuab12 image=ubuntu/focal
+</pre>
+
+Install gpuab12 using tenant-provided user-data:
+<pre>
+$ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
+</pre>
+
+## compute/uninstall
+
+Operational uninstall/secure-disk-erase and power-off compute resource(s).
+
+The compute resource(s) must be in the '+installed' state to uninstall.
+
+sample transcript:
+
+<pre>
+$ ccs compute/uninstall gpuab12
+</pre>
+
+> Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
+
 ## compute/launch
 
 Activate currently staged compute resources. The compute resources state transition to active+uninstalled.
@@ -184,41 +219,6 @@ $ ccs compute/terminate gpuc3d4
   }
 ]
 </pre>
-
-## compute/install
-
-Operational power-on compute resource(s) and install os image and ssh authorized key(s).
-
-The compute resource(s) must be in the '+uninstalled' state to install.
-
-1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
-1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
-
-sample transcripts:
-
-Install gpuab12 using default user-data:
-<pre>
-$ ccs compute/install gpuab12 image=ubuntu/focal
-</pre>
-
-Install gpuab12 using tenant-provided user-data:
-<pre>
-$ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
-</pre>
-
-## compute/uninstall
-
-Operational uninstall/secure-disk-erase and power-off compute resource(s).
-
-The compute resource(s) must be in the '+installed' state to uninstall.
-
-sample transcript:
-
-<pre>
-$ ccs compute/uninstall gpuab12
-</pre>
-
-> Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
 
 ## compute/user-data
 
