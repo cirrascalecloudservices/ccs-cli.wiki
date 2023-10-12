@@ -230,6 +230,7 @@ Query default Cirrascale-managed compute resource user-data.
 
 TODO further explain
 
+examples:
 <pre>
 $ ccs compute/user-data gpuab12
 </pre>
