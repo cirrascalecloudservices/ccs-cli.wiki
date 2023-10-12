@@ -223,7 +223,7 @@ $ ccs compute/uninstall gpuab12
 ## compute/user-data
 
 <pre>
-% ccs compute/user-data [resourceNames...]
+ccs compute/user-data [resourceNames...]
 </pre>
 
 Query default Cirrascale-managed compute resource user-data.
