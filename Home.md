@@ -149,7 +149,7 @@ Power-on compute resource(s) and install os image and ssh authorized key(s). Doe
 The compute resource(s) must be in the '+uninstalled' operational state to install. Installing an already installed compute resource returns failure.
 
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
-1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script
+1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script.. if not provided then default user_data is used (use "compute/user-data" to get default user_data)
 
 sample transcripts:
 
