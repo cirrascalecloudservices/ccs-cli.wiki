@@ -189,21 +189,25 @@ $ ccs compute/uninstall gpuab12
 
 Activate/launch currently staged (inactive) compute resources. The compute resources state transition to active+uninstalled. Billing/metering is started.
 
-1. type [required] the compute resource type to acquire, e.g., a5000x8
-1. tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.
+<pre>
+ccs compute/launch [resourceNames...]
+</pre>
 
-sample transcript:
+1. <strike>type [required] the compute resource type to acquire, e.g., a5000x8</strike>
+1. <strike>tenant_data [optional] tenant-supplied data.. e.g., can be used to correlate this elastic compute resource back to tenant system-of-record.</strike>
+
+examples:
 
 <pre>
-$ ccs compute/launch type=a5000x8
+$ ccs compute/launch gpuc3d4
 {
   "name": "GPUC3D4",
   "site": "san01",
   "type": "4u-8xgpu-4028gr",
   "status": "active",
+  "billing": "reserved",
   "primary_ip": "123.45.67.90/24",
-  "tenant_data": "",
-  "billing": "reserved"
+  "tenant_data": ""
 }
 </pre>
 
@@ -211,7 +215,11 @@ $ ccs compute/launch type=a5000x8
 
 Deactivate/terminate currently active compute resources. The compute resources state transition to staged+uninstalled. Billing/metering is stopped.
 
-sample transcript:
+<pre>
+ccs compute/terminate [resourceNames...]
+</pre>
+
+examples:
 
 <pre>
 $ ccs compute/terminate gpuc3d4
@@ -221,9 +229,9 @@ $ ccs compute/terminate gpuc3d4
     "site": "san01",
     "type": "4u-8xgpu-4028gr",
     "status": "staged",
+    "billing": "reserved",
     "primary_ip": "123.45.67.90/24",
     "tenant_data": "",
-    "billing": "reserved"
   }
 ]
 </pre>
