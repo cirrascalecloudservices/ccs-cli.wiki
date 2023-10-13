@@ -264,6 +264,8 @@ GET https://api.cirrascale.net/billing
 ...
 </pre>
 
+Billing granularity is per-minute. It can take up to one-minute for usage to appear in the billing report.
+
 # Appendix
 
 Notes:
