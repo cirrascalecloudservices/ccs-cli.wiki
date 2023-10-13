@@ -153,7 +153,7 @@ ccs compute/install [resourceNames...] image= [user_data=]
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
 1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script.. if not provided then default user_data is used (use "compute/user-data" to get default user_data)
 
-The compute resource(s) must be in the '+uninstalled' operational state to install. Installing an already installed compute resource returns failure.
+Compute resources must be in the 'active' admin state to install. Compute resources must be in the '+uninstalled' operational state to install.
 
 examples:
 
