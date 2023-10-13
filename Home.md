@@ -171,7 +171,11 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | 
 
 Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect billing/metering.
 
-The compute resource(s) must be in the '+installed' operational state to uninstall. Uninstalling an already uninstalled compute resource returns success.
+<pre>
+ccs compute/uninstall [resourceNames...]
+</pre>
+
+Compute resources must be in the 'active' admin state to uninstall. Uninstalling +uninstalled compute resources returns success.
 
 sample transcript:
 
