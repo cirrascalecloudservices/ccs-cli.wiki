@@ -32,7 +32,7 @@ Compute resource "usage" types:
 1. 'on-demand' - Cirrascale cloud compute resources on NO contract
    1. billing/metering lifecycle is tied to launch/terminate
    1. launched/active compute resources are billed/metered at the on-demand rate
-1. <strike>'spot' - interruptable Cirrascale cloud compute resources on NO contract. [unused capacity] [tbd]</strike>
+1. <strike>'spot' - Cirrascale cloud compute resources on NO contract, interruptable. [unused capacity] [tbd]</strike>
 
 Compute resource admin states:
 1. 'active' and 'staged': admin states
