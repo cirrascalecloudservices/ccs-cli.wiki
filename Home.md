@@ -136,6 +136,7 @@ $ ccs compute gpuab12 status=1
 1. power.. on or off (or error)
 1. cpu
 1. memory
+1. network
 1. storage
 
 admin status (here 'active') is augmented w/operational status (here '+installed')
