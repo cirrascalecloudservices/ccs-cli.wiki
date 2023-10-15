@@ -93,10 +93,10 @@ $ ccs self
 Query compute resources.
 
 <pre>
-ccs compute [deviceNames...] [status=0]
+ccs compute [resourceNames...] [status=0]
 </pre>
 
-1. deviceNames: the compute resource names to query
+1. resourceNames: the compute resource names to query
    1. if no compute resource names are given then all compute resources are queried
 1. status: set non-zero for deep operational status
 
