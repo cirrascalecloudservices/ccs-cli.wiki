@@ -255,9 +255,19 @@ examples:
 $ ccs compute/user-data gpuab12
 </pre>
 
-## compute/power-on
-## compute/power-off
 ## compute/power-reset
+
+<pre>
+ccs compute/power-reset [resourceNames...]
+</pre>
+
+examples:
+
+<pre>
+$ ccs compute/power-reset gpuab12
+</pre>
+
+> Note- It can take a few minutes for a machine to come back up after power-reset.
 
 TODO
 
