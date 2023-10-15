@@ -98,7 +98,7 @@ ccs compute [resourceNames...] [status=0]
 
 1. resourceNames: the compute resource names to query
    1. if no compute resource names are given then all compute resources are queried
-1. status: set non-zero for deep operational status
+1. status: set `status=1` to query operational status
 
 examples:
 
