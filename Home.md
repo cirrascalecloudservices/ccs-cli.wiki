@@ -27,12 +27,12 @@ Compute resource "usage" types:
    1. billing/metering lifecycle is NOT tied to launch/terminate
 1. 'reserved' - Cirrascale cloud compute resources on short-term/scheduled contract, e.g., MON-FRI 9am-5pm
    1. billing/metering lifecycle is tied to launch/terminate
-   1. launched/active compute resources "in-schedule" are billed/metered at the reserved rate
-   1. launched/active compute resources "outside-schedule" are billed/metered at the on-demand rate
+   1. active compute resources "in-schedule" are billed/metered at the reserved rate
+   1. active compute resources "outside-schedule" are billed/metered at the on-demand rate
 1. 'on-demand' - Cirrascale cloud compute resources on NO contract
    1. billing/metering lifecycle is tied to launch/terminate
-   1. launched/active compute resources are billed/metered at the on-demand rate
-1. <strike>'spot' - Cirrascale cloud compute resources on NO contract, can be interrupted. [spare/unused capacity] [tbd]</strike>
+   1. active compute resources are billed/metered at the on-demand rate
+1. <strike>'spot' - Cirrascale cloud compute resources on NO contract, interruptable. [spare/unused capacity] [tbd]</strike>
 
 Compute resource admin states:
 1. 'active' and 'staged': admin states
