@@ -173,7 +173,7 @@ $ ccs compute gpuab12 status=1
 
 admin status (here 'active') is augmented w/operational status (here '+installed')
 
-> Note- deep status is subject to throttle
+> Note- deep status is subject to ccs-api throttle
 
 ## compute/install
 
