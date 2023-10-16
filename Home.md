@@ -109,7 +109,7 @@ ssh/config
 
 ## self
 
-Aka whoami, can serve as a test to verify ccs-cli api key is correct.
+Get Cirrascale cloud tenant identity, aka whoami.
 
 sample transcript:
 
