@@ -75,6 +75,38 @@ $ ccs path [args...] [name=value...]
 
 TODO queries vs mutations
 
+## help
+
+Get ccs-cli help.
+
+<pre>
+ccs
+</pre>
+or
+<pre>
+ccs help
+</pre>
+
+examples:
+
+<pre>
+$ ccs
+billing
+compute [deviceNames...] [status=]
+compute/images
+compute/install [deviceNames...] image= [user_data=]
+compute/launch [deviceNames...]
+compute/power-reset [deviceNames...]
+compute/terminate [deviceNames...]
+compute/uninstall [deviceNames...]
+compute/user-data [deviceNames...]
+etc/hosts
+help
+self
+ssh/authorized-keys
+ssh/config
+</pre>
+
 ## self
 
 Aka whoami, can serve as a test to verify ccs-cli api key is correct.
