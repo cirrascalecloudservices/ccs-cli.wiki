@@ -175,52 +175,6 @@ admin status (here 'active') is augmented w/operational status (here '+installed
 
 > Note- deep status is subject to ccs-api throttle
 
-## compute/install
-
-Power-on compute resource(s) and install os image and ssh authorized key(s). Does NOT affect billing/metering.
-
-<pre>
-ccs compute/install [resourceNames...] image= [user_data=]
-</pre>
-
-1. resourceNames [required] the compute resources to install
-1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
-1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script.. if not provided then default user_data is used (use "compute/user-data" to get default user_data)
-
-Compute resources status must be `active+uninstalled` to install.
-
-examples:
-
-Install gpuab12 using default user-data:
-<pre>
-$ ccs compute/install gpuab12 image=ubuntu/focal
-</pre>
-
-Install gpuab12 using tenant-provided user-data:
-<pre>
-$ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
-</pre>
-
-## compute/uninstall
-
-Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect billing/metering.
-
-<pre>
-ccs compute/uninstall [resourceNames...]
-</pre>
-
-Compute resources status must be `active` uninstall. Uninstalling `active+uninstalled` compute resources returns success.
-
-1. resourceNames [required] the compute resources to uninstall
-
-sample transcript:
-
-<pre>
-$ ccs compute/uninstall gpuab12
-</pre>
-
-> Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
-
 ## compute/launch
 
 Activate/launch currently staged (inactive) compute resources. The compute resources state transition to active+uninstalled. Billing/metering is started.
@@ -271,6 +225,52 @@ $ ccs compute/terminate gpuc3d4
   }
 ]
 </pre>
+
+## compute/install
+
+Power-on compute resource(s) and install os image and ssh authorized key(s). Does NOT affect billing/metering.
+
+<pre>
+ccs compute/install [resourceNames...] image= [user_data=]
+</pre>
+
+1. resourceNames [required] the compute resources to install
+1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images" to get a list of available os images)
+1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script.. if not provided then default user_data is used (use "compute/user-data" to get default user_data)
+
+Compute resources status must be `active+uninstalled` to install.
+
+examples:
+
+Install gpuab12 using default user-data:
+<pre>
+$ ccs compute/install gpuab12 image=ubuntu/focal
+</pre>
+
+Install gpuab12 using tenant-provided user-data:
+<pre>
+$ ccs compute/install gpuab12 image=ubuntu/focal user_data=$(cat my-user-data | base64)
+</pre>
+
+## compute/uninstall
+
+Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect billing/metering.
+
+<pre>
+ccs compute/uninstall [resourceNames...]
+</pre>
+
+Compute resources status must be `active` uninstall. Uninstalling `active+uninstalled` compute resources returns success.
+
+1. resourceNames [required] the compute resources to uninstall
+
+sample transcript:
+
+<pre>
+$ ccs compute/uninstall gpuab12
+</pre>
+
+> Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
 
 ## compute/user-data
 
