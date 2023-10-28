@@ -66,10 +66,10 @@ Active compute resources can be:
 
 General synopsis:
 <pre>
-$ ccs path [args...] [name=value...]
+$ ccs &lt;noun/verb&gt; [args...] [name=value...]
 </pre>
 
-1. path: action, e.g., compute/install
+1. noun/verb: object+action, e.g., compute/install
 1. args: unnamed args, e.g., gpuab12
 1. name=value: named args, i.e., name/value pairs, e.g., image=ubuntu/focal
 
