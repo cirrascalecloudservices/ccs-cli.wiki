@@ -44,7 +44,8 @@ Compute resource operational states:
 1. '+installed', '+uninstalled', '+working': operational states
 1. operational state changes DO NOT affect billing/metering
 
-Cirrascale cloud compute resources use launch/terminate and can be active or staged:
+Cirrascale cloud compute resources can be administratively launched (activated) and terminated (deactivated), and can be operationally installed and uninstalled:
+
 ```mermaid
 stateDiagram
 state staged { (uninstalled) }
@@ -55,11 +56,11 @@ uninstalled --> installed : install()
 staged --> uninstalled : launch()
 active --> staged : terminate()
 ```
-Active compute resources are billed/metered (reserved rate, on-demand rate or spot rate). Staged compute resources are NOT billed/metered.
+Active compute resources are billed/metered (on-demand rate or spot rate). Staged compute resources are NOT billed/metered.
 
 Active compute resources can be:
-   1. self-serve installed (power-on, install os image)
-   1. self-serve uninstalled (secure disk erase, power-off).
+   1. self-serve installed (power-on and then install os image)
+   1. self-serve uninstalled (secure-disk-erase and then power-off).
    1. self-serve power-reset
 
 # Usage
