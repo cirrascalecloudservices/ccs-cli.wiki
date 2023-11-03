@@ -22,7 +22,7 @@ ccs-cli--https-->ccs-api
 
 # Concepts
 
-Compute resource "usage" types:
+Compute resource "billing/metering/usage" types:
 1. 'dedicated' - Cirrascale cloud compute resources on long-term contract
    1. billing/metering lifecycle is NOT tied to launch/terminate
 1. 'on-demand' - Cirrascale cloud compute resources on NO contract
