@@ -20,7 +20,7 @@ end
 ccs-cli--https-->ccs-api
 ```
 
-Terms..
+# Concepts
 
 Compute resource "usage" types:
 1. 'dedicated' - Cirrascale cloud compute resources on long-term contract
