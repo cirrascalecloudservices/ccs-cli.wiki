@@ -317,6 +317,12 @@ GET https://api.cirrascale.net/compute/images
 ]
 </pre>
 
+## compute/scripts [EXPERIMENTAL]
+
+ccs compute/scripts/get
+
+ccs compute/scripts/run
+
 ## billing [BETA]
 
 Get current billing/usage report.
