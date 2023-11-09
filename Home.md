@@ -119,9 +119,14 @@ sample transcript:
 <pre>
 $ ccs self
 {
- "name": "acme-corp"
+ "name": "acme-corp",
+ "patterns": ["/**"]
 }
 </pre>
+
+1. patterns - authorization 'ant' patterns..
+   1. e.g., "/**" is 'full' access
+   1. e.g., "/**/get" is 'read-only' access
 
 ## compute/get
 
