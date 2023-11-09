@@ -124,12 +124,12 @@ $ ccs self
 }
 </pre>
 
-## compute
+## compute/get
 
 Query compute resources.
 
 <pre>
-ccs compute [resourceNames...] [status=0]
+ccs compute/get [resourceNames...] [status=0]
 </pre>
 
 1. resourceNames: the compute resource names to query
@@ -139,7 +139,7 @@ ccs compute [resourceNames...] [status=0]
 examples:
 
 <pre>
-$ ccs compute
+$ ccs compute/get
 ---------------------------------------------------------------------------------------
  name     site   type             status  billing    public_ip          private_ip 
 ---------------------------------------------------------------------------------------
@@ -150,7 +150,7 @@ $ ccs compute
 </pre>
 
 <pre>
-$ ccs compute gpuab12
+$ ccs compute/get gpuab12
 ---------------------------------------------------------------------------------------
  name     site   type             status  billing    public_ip          private_ip 
 ---------------------------------------------------------------------------------------
@@ -159,7 +159,7 @@ $ ccs compute gpuab12
 </pre>
 
 <pre>
-$ ccs compute gpuab12 status=1
+$ ccs compute/get gpuab12 status=1
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
  name     site   type             status            billing    public_ip        private_ip      image         power  cpu       memory   network       storage 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -279,10 +279,10 @@ $ ccs compute/uninstall gpuab12
 
 > Note- Uninstalling compute resources can take a few minutes for secure-disk-erase before becoming available again for install.
 
-## compute/user-data
+## compute/user-data/get
 
 <pre>
-ccs compute/user-data [resourceNames...]
+ccs compute/user-data/get [resourceNames...]
 </pre>
 
 Query default Cirrascale-managed compute resource user-data.
@@ -310,12 +310,12 @@ $ ccs compute/power-reset gpuab12
 
 TODO
 
-## compute/images
+## compute/images/get
 
 Query compute image values.
 
 <pre>
-% ccs compute/images
+% ccs compute/images/get
 GET https://api.cirrascale.net/compute/images
 [
   "ubuntu/focal",
@@ -329,12 +329,12 @@ ccs compute/scripts/get
 
 ccs compute/scripts/run
 
-## billing [BETA]
+## billing/get [BETA]
 
 Get current billing/usage report.
 
 <pre>
-$ ccs billing
+$ ccs billing/get
 GET https://api.cirrascale.net/billing
 ...
 </pre>
