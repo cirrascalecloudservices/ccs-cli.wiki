@@ -92,20 +92,23 @@ examples:
 
 <pre>
 $ ccs
-billing
+billing/get
 compute [deviceNames...] [status=]
-compute/images
+compute/get [deviceNames...] [status=]
+compute/images/get
 compute/install [deviceNames...] image= [user_data=]
 compute/launch [deviceNames...]
 compute/power-reset [deviceNames...]
+compute/scripts/get [args...] data=
 compute/terminate [deviceNames...]
 compute/uninstall [deviceNames...]
-compute/user-data [deviceNames...]
-etc/hosts
-help
-self
-ssh/authorized-keys
-ssh/config
+compute/user-data/get [deviceNames...]
+etc/hosts/get [private=0]
+get
+help/get
+self/get
+ssh/authorized-keys/get
+ssh/config/get [private=0]
 </pre>
 
 ## self
