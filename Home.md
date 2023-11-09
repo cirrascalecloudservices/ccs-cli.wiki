@@ -93,7 +93,6 @@ examples:
 <pre>
 $ ccs
 billing/get
-compute [deviceNames...] [status=]
 compute/get [deviceNames...] [status=]
 compute/images/get
 compute/install [deviceNames...] image= [user_data=]
