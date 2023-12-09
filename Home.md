@@ -329,9 +329,9 @@ GET https://api.cirrascale.net/compute/images
 
 ## compute/scripts [EXPERIMENTAL]
 
-ccs compute/scripts/get
+Cirrascale curated set of helper scripts.
 
-ccs compute/scripts/run
+ccs compute/scripts/get
 
 ## billing/get [BETA]
 
