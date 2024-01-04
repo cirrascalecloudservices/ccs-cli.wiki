@@ -133,12 +133,12 @@ $ ccs self
 Query compute resources.
 
 <pre>
-ccs compute/get [resourceNames...] [status=0]
+ccs compute/get [resourceNames...]
 </pre>
 
 1. resourceNames: the compute resource names to query
-   1. if no compute resource names are given then all compute resources are queried
-1. status: set `status=1` to query operational status
+   1. if no compute resource names are given then all compute resources are queried for config
+   1. else the given compute resources are queried for config and status
 
 examples:
 
@@ -155,15 +155,6 @@ $ ccs compute/get
 
 <pre>
 $ ccs compute/get gpuab12
----------------------------------------------------------------------------------------
- name     site   type             status  billing    public_ip          private_ip 
----------------------------------------------------------------------------------------
- GPUAB12  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.89/24    - 
----------------------------------------------------------------------------------------
-</pre>
-
-<pre>
-$ ccs compute/get gpuab12 status=1
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
  name     site   type             status            billing    public_ip        private_ip      image         power  cpu       memory   network       storage 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
