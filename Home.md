@@ -291,6 +291,8 @@ $ ccs compute/user-data gpuab12
 
 ## compute/power-reset
 
+Performs a warm-reset (think ctrl-alt-del in DOS).
+
 <pre>
 ccs compute/power-reset [resourceNames...]
 </pre>
