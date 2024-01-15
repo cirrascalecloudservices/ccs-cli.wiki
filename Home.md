@@ -331,8 +331,20 @@ ccs compute/scripts/get
 Get current billing/usage report.
 
 <pre>
+ccs billing/get [status=]
+</pre>
+
+sample:
+
+<pre>
 $ ccs billing/get
 GET https://api.cirrascale.net/billing
+...
+</pre>
+
+<pre>
+$ ccs billing/get status=active
+GET https://api.cirrascale.net/billing?status=active
 ...
 </pre>
 
