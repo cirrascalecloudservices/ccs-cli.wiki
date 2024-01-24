@@ -251,7 +251,7 @@ $ ccs compute/install gpuab12 image=ubuntu/focal
 
 Install gpuab12 using tenant-provided user-data:
 <pre>
-$ ccs compute/install gpuab12 image=ubuntu/focal user_data="$(cat my-user-data | base64)"
+$ ccs compute/install gpuab12 image=ubuntu/focal user_data="$(cat my-user-data.yaml | base64)"
 </pre>
 
 > Note- note the double quotes!! ^^
