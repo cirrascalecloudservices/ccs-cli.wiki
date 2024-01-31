@@ -352,6 +352,10 @@ GET https://api.cirrascale.net/billing?status=active
 
 Billing granularity is per-minute. It can take up to one-minute for usage to appear in the billing report.
 
+## ssh/authorized-keys/get
+
+tbd
+
 # Appendix
 
 Notes:
