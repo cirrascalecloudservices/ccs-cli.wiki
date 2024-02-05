@@ -164,7 +164,7 @@ $ ccs compute/get gpuab12
 
 1. operational state
    1. "+installed" steady state.. machine is powered on and os image installed
-   1. "+uninstalled" steady state.. machine is powered off and disks erased
+   1. "+uninstalled" steady state.. machine is powered off and secure-disk-erased
    1. "+working" transient state
 1. image the installed os image, e.g, ubuntu/focal
 1. power.. on or off (or error)
