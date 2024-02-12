@@ -34,15 +34,15 @@ Compute resource "billing/metering/usage" types:
    1. active compute resources "outside-schedule" are billed/metered at the on-demand rate
 1. <strike>'spot' - Cirrascale cloud compute resources on NO contract, interruptable. [spare/unused capacity] [tbd]</strike>
 
-Compute resource admin states:
-1. 'active' and 'staged': admin states
-   1. launching a compute resource transitions the compute resource state to 'active'.. billing/metering is started
-   1. terminating a compute resource transitions the compute resource state to 'staged'.. billing/metering is stopped
-1. admin state changes DO affect billing/metering
+Compute resource admin statuses:
+1. 'active' and 'staged': admin statuses
+   1. launching a compute resource transitions the compute resource status to 'active'.. billing/metering is started
+   1. terminating a compute resource transitions the compute resource status to 'staged'.. billing/metering is stopped
+1. admin status changes DO affect billing/metering
 
-Compute resource operational states:
-1. '+installed', '+uninstalled', '+working': operational states
-1. operational state changes DO NOT affect billing/metering
+Compute resource operational statuses:
+1. '+installed', '+uninstalled', '+working': operational status
+1. operational status changes DO NOT affect billing/metering
 
 Cirrascale cloud compute resources can be administratively launched (activated) and terminated (deactivated), and can be operationally installed and uninstalled:
 
@@ -162,7 +162,7 @@ $ ccs compute/get gpuab12
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
 </pre>
 
-1. operational state
+1. operational status
    1. "+installed" steady state.. machine is powered on and os image installed
    1. "+uninstalled" steady state.. machine is powered off and secure-disk-erased
    1. "+working" transient state
@@ -179,7 +179,7 @@ admin status (here 'active') is augmented w/operational status (here '+installed
 
 ## compute/launch
 
-Activate/launch currently staged (inactive) compute resources. The compute resources state transition to active+uninstalled. Billing/metering is started.
+Activate/launch currently staged (inactive) compute resources. The compute resources' status transition to active+uninstalled. Billing/metering is started.
 
 <pre>
 ccs compute/launch [resourceNames...]
@@ -205,7 +205,7 @@ $ ccs compute/launch gpuc3d4
 
 ## compute/terminate
 
-Deactivate/terminate currently active compute resources. The compute resources state transition to staged+uninstalled. Billing/metering is stopped.
+Deactivate/terminate currently active compute resources. The compute resources' status transition to staged+uninstalled. Billing/metering is stopped.
 
 <pre>
 ccs compute/terminate [resourceNames...]
