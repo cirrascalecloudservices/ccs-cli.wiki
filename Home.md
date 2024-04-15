@@ -9,7 +9,7 @@ Welcome to the ccs-cli wiki!
 ```mermaid
 graph
 
-subgraph e.g., user's macbook
+subgraph "e.g., user's macbook"
 ccs-cli[ccs-cli, e.g.,\n% ccs compute]
 end
 
