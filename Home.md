@@ -13,7 +13,7 @@ subgraph "e.g., user's macbook"
 ccs-cli[ccs-cli, e.g.,\n% ccs compute]
 end
 
-subgraph Cirrascale Cloud
+subgraph "Cirrascale Cloud"
 ccs-api-->ccs-ctlplane-->compute+network+storage
 end
 
