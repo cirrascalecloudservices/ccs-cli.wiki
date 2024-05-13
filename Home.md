@@ -309,6 +309,16 @@ $ ccs compute/power-reset gpuab12
 
 TODO
 
+## compute/power-status
+
+Examples:
+
+<pre>
+% ccs compute/power-status gpuab12
+# GPUAB12
+Chassis Power is off
+</pre>
+
 ## compute/images/get
 
 Query compute image values.
