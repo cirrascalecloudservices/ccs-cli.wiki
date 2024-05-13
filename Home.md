@@ -311,6 +311,8 @@ TODO
 
 ## compute/power-status
 
+Query bmc/ipmi for power status.
+
 Examples:
 
 <pre>
