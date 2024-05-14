@@ -119,8 +119,7 @@ sample transcript:
 <pre>
 $ ccs self
 {
- "name": "acme-corp",
- "patterns": ["/**"]
+ "name": "acme-corp"
 }
 </pre>
 
