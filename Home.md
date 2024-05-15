@@ -161,7 +161,11 @@ $ ccs compute/get gpuab12
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
 </pre>
 
-1. operational status
+1. config "state"
+   1. "rental" this is the 'good' steady-state.. the machine is turned-over and is 'up' from ccs perspective
+   1. "rental-*" these are bad states.. the machine is turned-over but is 'down' from ccs perspective
+   1. "planned" and "planned-*".. these are good transient states.. the machine is in the process of being turned-over
+1. operational "status"
    1. "+installed" steady state.. machine is powered on and os image installed
    1. "+uninstalled" steady state.. machine is powered off and secure-disk-erased
    1. "+working" transient state
