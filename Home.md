@@ -335,6 +335,14 @@ Cirrascale curated set of helper scripts.
 
 ccs compute/scripts/get
 
+## network/get [BETA]
+
+query tenant network
+
+<pre>
+$ ccs network
+</pre>
+
 ## billing/get [BETA]
 
 Get current billing/usage report.
