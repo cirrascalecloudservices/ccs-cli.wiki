@@ -168,9 +168,9 @@ $ ccs compute/get gpuab12
 1. network
 1. storage
 
-admin status (here 'active') is augmented w/operational status (here '+installed')
+operational status (here 'active') is augmented w/deep operational status (here '+installed')
 
-> Note- compute resource remote status is subject to ccs-api throttle
+> Note- deep operational status is subject to ccs-api throttle
 
 ## compute/launch
 
