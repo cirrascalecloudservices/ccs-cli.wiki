@@ -143,22 +143,14 @@ examples:
 
 <pre>
 $ ccs compute/get
----------------------------------------------------------------------------------------
- name     site   type             status  billing    public_ip          private_ip 
----------------------------------------------------------------------------------------
- GPUAB12  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.89/24    - 
- GPUCD34  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.90/24    - 
- GPUEF56  san01  4u-8xgpu-4028gr  active  dedicated  123.45.67.91/24    - 
----------------------------------------------------------------------------------------
+{"name":"GPUAB12","site":"san01","location":"8 (S1-F1-R22-C04)","type":"4u-8xgpu-4028gr","billing":"dedicated","state":"rental","status":"active","addresses":["123.45.67.89/24"]}
+{"name":"GPUCD34","site":"san01","location":"8 (S1-F1-R22-C05)","type":"4u-8xgpu-4028gr","billing":"dedicated","state":"rental","status":"active","addresses":["123.45.67.90/24"]}
+{"name":"GPUEF56","site":"san01","location":"8 (S1-F1-R22-C06)","type":"4u-8xgpu-4028gr","billing":"dedicated","state":"rental","status":"active","addresses":["123.45.67.91/24"]}
 </pre>
 
 <pre>
 $ ccs compute/get gpuab12
---------------------------------------------------------------------------------------------------------------------------------------------------------------
- name     site   type             status            billing    public_ip        private_ip      image         power  cpu       memory   network       storage 
---------------------------------------------------------------------------------------------------------------------------------------------------------------
- GPUAB12  san01  4u-8xgpu-4028gr  active+installed  dedicated  123.45.67.89/24  10.0.67.89/24   ubuntu/focal  on     40 cores  128 GiB  [2x1G 2x25G]  [1.2TB] 
---------------------------------------------------------------------------------------------------------------------------------------------------------------
+{"name":"GPUAB12","site":"san01","location":"8 (S1-F1-R22-C04)","type":"4u-8xgpu-4028gr","billing":"dedicated","state":"rental","status":"active+installed","addresses":["123.45.67.89/24"]}
 </pre>
 
 1. config "state"
