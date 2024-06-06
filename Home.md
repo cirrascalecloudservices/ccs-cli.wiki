@@ -259,7 +259,9 @@ Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect b
 ccs compute/uninstall [resourceNames...]
 </pre>
 
-Compute resources status must be `active` uninstall. Uninstalling `active+uninstalled` compute resources returns success.
+Compute resources status must be `active` to uninstall.
+
+Invoking compute/uninstall on `active+uninstalled` compute resources is effectively a no-op and returns success.
 
 1. resourceNames [required] the compute resources to uninstall
 
