@@ -288,9 +288,11 @@ examples:
 $ ccs compute/user-data gpuab12
 </pre>
 
+## compute/power-on
+## compute/power-off
 ## compute/power-reset
 
-Performs a warm-reset (think ctrl-alt-del in DOS).
+Power-reset performs a soft reset (think ctrl-alt-del in DOS).
 
 <pre>
 ccs compute/power-reset [resourceNames...]
