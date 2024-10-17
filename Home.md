@@ -310,7 +310,7 @@ TODO
 
 ## compute/power-status
 
-Query bmc/ipmi for power status.
+Query bmc for power status.
 
 Examples:
 
