@@ -339,6 +339,10 @@ Cirrascale curated set of helper scripts.
 
 ccs compute/scripts/get
 
+## computevm/get
+
+TODO
+
 ## network/get [BETA]
 
 query tenant network
