@@ -10,7 +10,7 @@ Welcome to the ccs-cli wiki!
 graph
 
 subgraph "e.g., user's macbook"
-ccs-cli[ccs-cli, e.g.,\n% ccs compute/get]
+ccs-cli["ccs-cli, e.g.,<br/>% ccs compute/get"]
 end
 
 subgraph "Cirrascale Cloud"
