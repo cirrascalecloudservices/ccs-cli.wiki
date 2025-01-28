@@ -34,13 +34,13 @@ Compute resource "billing/metering/usage" types:
    1. active compute resources "outside-schedule" are billed/metered at the on-demand rate
 1. <strike>'spot' - Cirrascale cloud compute resources on NO contract, interruptable. [spare/unused capacity] [tbd]</strike>
 
-Compute resource tenant-managed admin statuses:
+Compute resource tenant-managed admin statuses (managed w/launch and terminate):
 1. 'active' and 'staged': admin statuses
    1. launching a compute resource transitions the compute resource status to 'active'.. billing/metering is started
    1. terminating a compute resource transitions the compute resource status to 'staged'.. billing/metering is stopped
 1. admin status changes DO affect billing/metering
 
-Compute resource tenant-managed operational statuses:
+Compute resource tenant-managed operational statuses (managed w/install and uninstall):
 1. '+installed', '+uninstalled', '+working': operational status
 1. operational status changes DO NOT affect billing/metering
 
