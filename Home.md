@@ -239,7 +239,7 @@ ccs compute/install [resourceNames...] image= [user_data=]
 
 1. resourceNames [required] the compute resources to install
 1. image [required] the os image to install on the compute resource e.g., ubuntu/focal (use "ccs compute/images/get" to get a list of available os images)
-1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script.. if not provided then default user_data is used (use "compute/user-data" to get default user_data)
+1. user_data [optional] base64-encoded cloud-init user-data, e.g., cloud-config script.. if not provided then default Cirrascale-managed user_data is used (use "compute/user-data" to get default user_data)
 
 Compute resources status must be `active+uninstalled` to install.
 
@@ -256,6 +256,8 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data="$(cat my-user-data.y
 </pre>
 
 > Note- note the double quotes!! ^^
+
+> ProTip- use 'yq' to validate cloud-init user-data yaml syntax, and u can use Canonical "Multipass" to conveniently launch vms on your local computer to test cloud-init scripts
 
 ## compute/uninstall
 
