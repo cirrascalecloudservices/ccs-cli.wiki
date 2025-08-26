@@ -47,7 +47,7 @@ Compute resource tenant-managed admin statuses (managed w/launch and terminate):
 1. admin status changes DO affect billing/metering
 
 Compute resource tenant-managed operational statuses (managed w/install and uninstall):
-1. '+installed', '+uninstalled', '+working': operational status
+1. '+installed', '+uninstalled', '+working', '+failure': operational status
 1. operational status changes DO NOT affect billing/metering
 
 Cirrascale Cloud compute resources can be administratively launched (activated) and administratively terminated (deactivated), and can be operationally installed and operationally uninstalled:
