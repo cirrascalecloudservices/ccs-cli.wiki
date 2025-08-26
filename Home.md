@@ -167,6 +167,7 @@ $ ccs compute/get gpuab12
    1. "+installed" steady state.. machine is powered on and os image installed
    1. "+uninstalled" steady state.. machine is powered off and secure-disk-erased
    1. "+working" transient state.. either working toward +installed or working toward +uninstalled
+   1. "+failure" steady state.. machine is in a failure state and requires cirrascale help/support
 1. image the installed os image, e.g, ubuntu/focal
 1. power.. on or off (or error)
 1. cpu
