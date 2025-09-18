@@ -297,6 +297,7 @@ examples:
 $ ccs compute/user-data gpuab12
 </pre>
 
+## compute/power-cycle
 ## compute/power-on
 ## compute/power-off
 ## compute/power-reset
