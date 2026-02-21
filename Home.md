@@ -22,16 +22,16 @@ ccs-cli--https-->ccs-api
 
 # Concepts
 
-Compute resource "billing/metering/usage" types:
+Compute resource "billing" types:
 1. 'dedicated' - Cirrascale cloud compute resources on long-term contract
-   1. billing/metering lifecycle is NOT tied to launch/terminate
+   1. billing lifecycle is NOT tied to launch/terminate
 1. 'on-demand' - Cirrascale cloud compute resources on NO contract
-   1. billing/metering lifecycle is tied to launch/terminate
-   1. active compute resources are billed/metered at the on-demand rate
+   1. billing lifecycle is tied to launch/terminate
+   1. active compute resources are billed at the on-demand rate
 1. 'reserved' - Cirrascale cloud compute resources on short-term/scheduled contract, e.g., MON-FRI 9am-5pm
-   1. billing/metering lifecycle is tied to launch/terminate
-   1. active compute resources "inside-schedule" are billed/metered at the reserved rate
-   1. active compute resources "outside-schedule" are billed/metered at the on-demand rate
+   1. billing lifecycle is tied to launch/terminate
+   1. active compute resources "inside-schedule" are billed at the reserved rate
+   1. active compute resources "outside-schedule" are billed at the on-demand rate
 1. <strike>'spot' - Cirrascale cloud compute resources on NO contract, interruptable. [spare/unused capacity] [tbd]</strike>
 
 Cirrascale-managed compute resource statuses:
@@ -42,13 +42,13 @@ Cirrascale-managed compute resource statuses:
 
 Compute resource tenant-managed admin statuses (managed w/launch and terminate):
 1. 'active' and 'staged': admin statuses
-   1. launching a compute resource transitions the compute resource status to 'active'.. billing/metering is started
-   1. terminating a compute resource transitions the compute resource status to 'staged'.. billing/metering is stopped
-1. admin status changes DO affect billing/metering
+   1. launching a compute resource transitions the compute resource status to 'active'.. billing is started
+   1. terminating a compute resource transitions the compute resource status to 'staged'.. billing is stopped
+1. admin status changes DO affect billing
 
 Compute resource tenant-managed operational statuses (managed w/install and uninstall):
 1. '+installed', '+uninstalled', '+working', '+failure': operational status
-1. operational status changes DO NOT affect billing/metering
+1. operational status changes DO NOT affect billing
 
 Cirrascale Cloud compute resources can be administratively launched (activated) and administratively terminated (deactivated), and can be operationally installed and operationally uninstalled:
 
@@ -62,7 +62,7 @@ uninstalled --> installed : install()
 staged --> uninstalled : launch()
 active --> staged : terminate()
 ```
-Active compute resources are billed/metered (on-demand rate or spot rate). Staged compute resources are NOT billed/metered.
+Active compute resources are billed (on-demand rate or spot rate). Staged compute resources are NOT billed.
 
 Active compute resources can be:
    1. self-serve installed (power-on and then install os image)
@@ -181,7 +181,7 @@ operational status (here 'active') is augmented w/deep operational status (here 
 
 ## compute/launch
 
-Activate/launch currently staged (inactive) compute resources. The compute resources' status transition to active+uninstalled. Billing/metering is started.
+Activate/launch currently staged (inactive) compute resources. The compute resources' status transition to active+uninstalled. Billing is started.
 
 <pre>
 ccs compute/launch [resourceNames...]
@@ -207,7 +207,7 @@ $ ccs compute/launch gpuc3d4
 
 ## compute/terminate
 
-Deactivate/terminate currently active compute resources. The compute resources' status transition to staged+uninstalled. Billing/metering is stopped.
+Deactivate/terminate currently active compute resources. The compute resources' status transition to staged+uninstalled. Billing is stopped.
 
 <pre>
 ccs compute/terminate [resourceNames...]
@@ -232,7 +232,7 @@ $ ccs compute/terminate gpuc3d4
 
 ## compute/install
 
-Power-on compute resource(s) and install os image and ssh authorized key(s). Does NOT affect billing/metering.
+Power-on compute resource(s) and install os image and ssh authorized key(s). Does NOT affect billing.
 
 <pre>
 ccs compute/install [resourceNames...] image= [user_data=]
@@ -262,7 +262,7 @@ $ ccs compute/install gpuab12 image=ubuntu/focal user_data="$(cat my-user-data.y
 
 ## compute/uninstall
 
-Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect billing/metering.
+Uninstall/secure-disk-erase and power-off compute resource(s). Does NOT affect billing.
 
 <pre>
 ccs compute/uninstall [resourceNames...]
