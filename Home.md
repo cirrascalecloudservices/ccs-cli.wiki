@@ -108,12 +108,9 @@ compute/scripts/get [args...] data=
 compute/terminate [deviceNames...]
 compute/uninstall [deviceNames...]
 compute/user-data/get [deviceNames...]
-etc/hosts/get [private=0]
 get
 help/get
 self/get
-ssh/authorized-keys/get
-ssh/config/get [private=0]
 </pre>
 
 ## self
