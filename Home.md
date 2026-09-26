@@ -341,12 +341,6 @@ GET https://api.cirrascale.net/compute/images
 ]
 </pre>
 
-## compute/scripts [EXPERIMENTAL]
-
-Cirrascale curated set of helper scripts.
-
-ccs compute/scripts/get
-
 ## billing/get [BETA]
 
 Get current billing/usage report.
