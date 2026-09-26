@@ -298,6 +298,9 @@ $ ccs compute/user-data gpuab12
 </pre>
 
 ## compute/power-cycle
+
+tbd
+
 ## compute/power-reset
 
 Power-reset performs a soft reset (think ctrl-alt-del in DOS).
@@ -347,18 +350,6 @@ Cirrascale curated set of helper scripts.
 
 ccs compute/scripts/get
 
-## computevm/get
-
-TODO
-
-## network/get [BETA]
-
-query tenant network
-
-<pre>
-$ ccs network
-</pre>
-
 ## billing/get [BETA]
 
 Get current billing/usage report.
@@ -382,10 +373,6 @@ GET https://api.cirrascale.net/billing?status=active
 </pre>
 
 Billing granularity is per-minute. It can take up to one-minute for usage to appear in the billing report.
-
-## ssh/authorized-keys/get
-
-tbd
 
 # Appendix
 
